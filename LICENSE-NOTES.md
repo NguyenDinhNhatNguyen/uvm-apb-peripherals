@@ -8,6 +8,8 @@ This repository holds UVM testbenches. Each IP folder has a `dut/` folder with t
 |---|---|---|---|
 | `uart_rx` | `receiver.v` and `transmitter.v`, copyright 2023 Chandra prakash | MIT (`uart_rx/dut/LICENSE.txt`) | Used unchanged. `dut/bugs/receiver_bug.v` is a copy with one deliberate bug for bug-injection |
 | `spi_master` | OpenCores SPI Master core by Simon Srot, APB interface added by Mark Peryer, spec rev 0.7 | LGPL v2.1 or later (text in the header of each RTL file) | Used unchanged. `dut/bugs/spi_shift_bug.v` is a copy with one deliberate bug |
+| `uart_tx` | `transmitter.v`, copyright 2023 Chandra prakash | MIT (`uart_tx/dut/LICENSE.txt`) | Used unchanged. `dut/bugs/` holds two copies with one deliberate bug each |
+| `sync_fifo` | `sync_fifo.sv` written for this repository | Same license as the testbench code (TBD by the repository owner) | Specification in `sync_fifo/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
 
 Files written for this repository (RTL of the later IPs) are marked in their own README.
 
