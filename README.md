@@ -10,8 +10,8 @@ UVM testbenches for small open-source IP blocks. Every testbench checks data wit
 | [spi_master](spi_master) | OpenCores SPI master, APB side, outbound and inbound paths | Done |
 | [uart_tx](uart_tx) | UART transmitter, SVA timing checks, busy-DV test, two bug-injection runs | Done |
 | [sync_fifo](sync_fifo) | Synchronous FIFO, own RTL, spec and test plan first, queue reference model, SVA, coverage cross, two bug-injection runs | Done |
-| apb_gpio | APB GPIO | Planned |
-| mux | Serializing mux, own RTL | Planned |
+| [apb_gpio](apb_gpio) | APB GPIO with interrupts, own RTL, register and pin reference model, synchronizer timing check, two bug-injection runs | Done |
+| [mux](mux) | Serializing mux, own RTL, queue reference model, also runs against the course mux, two bug-injection runs | Done |
 
 ## Tools
 

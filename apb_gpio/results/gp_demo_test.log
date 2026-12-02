@@ -1,0 +1,632 @@
+Reading C:/questasim64_10.2c/tcl/vsim/pref.tcl 
+
+# 10.2c
+
+# vsim +UVM_TESTNAME=gp_demo_test -coverage -do cov.do -c -sv_seed random vopt_top 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.gp_tlm_pkg(fast)
+# Loading work.gp_seq_pkg(fast)
+# Loading work.gp_cov_pkg(fast)
+# Loading work.gp_chk_pkg(fast)
+# Loading work.gp_cfg_pkg(fast)
+# Loading work.gp_agent_pkg(fast)
+# Loading work.gp_env_pkg(fast)
+# Loading work.gp_test_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.clk_rst_if(fast)
+# Loading work.gpio_if(fast)
+# Loading work.apb_gpio(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.2c/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# 
+# Sv_Seed = 407595242
+# do cov.do 
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.2
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test gp_demo_test...
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 151000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 181000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 211000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 241000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 271000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 301000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0xa5a5a500               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 331000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 361000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0xa5a5a5ff               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 371000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0xff gpio_oe=0x00 (EXPECTED 0xff 0x00)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 391000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x000000ff ACTUAL=0x000000ff MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 421000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0xa5a5a5aa               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 431000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0xaa gpio_oe=0x00 (EXPECTED 0xaa 0x00)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 451000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x000000aa ACTUAL=0x000000aa MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 481000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0xa5a5a555               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 491000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x55 gpio_oe=0x00 (EXPECTED 0x55 0x00)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 511000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000055 ACTUAL=0x00000055 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 541000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0xa5a5a50f               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 551000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x0f gpio_oe=0x00 (EXPECTED 0x0f 0x00)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 571000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x0000000f ACTUAL=0x0000000f MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 601000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0xa5a5a5f0               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 611000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0xf0 gpio_oe=0x00 (EXPECTED 0xf0 0x00)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 631000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x000000f0 ACTUAL=0x000000f0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 661000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000001               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 671000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x01 gpio_oe=0x00 (EXPECTED 0x01 0x00)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 691000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 721000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000002               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 731000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x02 gpio_oe=0x00 (EXPECTED 0x02 0x00)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 751000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000002 ACTUAL=0x00000002 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 781000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000004               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 791000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x04 gpio_oe=0x00 (EXPECTED 0x04 0x00)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 811000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000004 ACTUAL=0x00000004 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 841000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000008               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 851000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x08 gpio_oe=0x00 (EXPECTED 0x08 0x00)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 871000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000008 ACTUAL=0x00000008 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 901000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000010               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 911000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x10 gpio_oe=0x00 (EXPECTED 0x10 0x00)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 931000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000010 ACTUAL=0x00000010 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 961000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000020               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 971000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x20 gpio_oe=0x00 (EXPECTED 0x20 0x00)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 991000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000020 ACTUAL=0x00000020 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 1021000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000040               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 1031000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x40 gpio_oe=0x00 (EXPECTED 0x40 0x00)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 1051000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000040 ACTUAL=0x00000040 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 1081000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000080               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 1091000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x80 gpio_oe=0x00 (EXPECTED 0x80 0x00)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 1111000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000080 ACTUAL=0x00000080 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 1141000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0xffffffff               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 1151000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0xff gpio_oe=0x00 (EXPECTED 0xff 0x00)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 1171000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x000000ff ACTUAL=0x000000ff MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 1201000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000000               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 1231000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 1261000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x000000ff               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 1271000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0xff gpio_oe=0xff (EXPECTED 0xff 0xff)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 1291000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x000000ff ACTUAL=0x000000ff MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 1321000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x000000aa               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 1331000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0xff gpio_oe=0xaa (EXPECTED 0xff 0xaa)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 1351000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x000000aa ACTUAL=0x000000aa MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 1381000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000055               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 1391000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0xff gpio_oe=0x55 (EXPECTED 0xff 0x55)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 1411000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x00000055 ACTUAL=0x00000055 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 1441000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x0000000f               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 1451000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0xff gpio_oe=0x0f (EXPECTED 0xff 0x0f)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 1471000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x0000000f ACTUAL=0x0000000f MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 1501000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x000000f0               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 1511000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0xff gpio_oe=0xf0 (EXPECTED 0xff 0xf0)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 1531000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x000000f0 ACTUAL=0x000000f0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 1561000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0xffffffff               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 1591000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x000000ff ACTUAL=0x000000ff MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 1621000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x00000000               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 1651000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000000               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 1661000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x00 gpio_oe=0xf0 (EXPECTED 0x00 0xf0)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 1681000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000000               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 1691000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x00 gpio_oe=0x00 (EXPECTED 0x00 0x00)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 1701000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xa5
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 1721000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x000000a5 ACTUAL=0x000000a5 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 1741000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x00
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 1761000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 1781000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xa4
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 1811000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x000000a4 ACTUAL=0x000000a4 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 1831000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x00
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 1861000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 1881000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xa7
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 1921000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x000000a7 ACTUAL=0x000000a7 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 1941000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x00
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 1981000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 2001000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xa6
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 2051000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x000000a6 ACTUAL=0x000000a6 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 2071000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x00
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 2121000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 2151000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 2211000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xff
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 2221000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 2291000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x000000ff ACTUAL=0x000000ff MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 2351000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x00
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 2361000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x000000ff ACTUAL=0x000000ff MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 2421000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xaa
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 2431000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 2491000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x55
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 2501000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x000000aa ACTUAL=0x000000aa MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 2571000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000055 ACTUAL=0x00000055 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 2631000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xaa
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 2641000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000055 ACTUAL=0x00000055 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 2701000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x0f
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 2711000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x000000aa ACTUAL=0x000000aa MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 2771000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xf0
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 2781000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x0000000f ACTUAL=0x0000000f MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 2851000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x000000f0 ACTUAL=0x000000f0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 2911000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x0f
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 2921000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x000000f0 ACTUAL=0x000000f0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 2991000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0xffffffff (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 3021000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x0000000f ACTUAL=0x0000000f MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 3041000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x00
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 3091000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x0f
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 3151000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 3171000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x00
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 3231000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x0000003c               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 3251000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xff
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(53) @ 3281000: uvm_test_top.env.sb [sb] IRQ 1 (INT_STATUS 0x3c)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 3311000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x0000003c ACTUAL=0x0000003c MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 3341000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000000               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 3371000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x0000003c ACTUAL=0x0000003c MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 3401000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x0000000c               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 3431000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000030 ACTUAL=0x00000030 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 3461000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0xffffffff               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(53) @ 3471000: uvm_test_top.env.sb [sb] IRQ 0 (INT_STATUS 0x00)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 3491000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 3511000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x00
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 3561000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x3c
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 3581000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x000000ff               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(53) @ 3591000: uvm_test_top.env.sb [sb] IRQ 1 (INT_STATUS 0x3c)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 3641000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x0000003c ACTUAL=0x0000003c MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 3671000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x0000003c ACTUAL=0x0000003c MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 3701000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x000000ff               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(53) @ 3711000: uvm_test_top.env.sb [sb] IRQ 0 (INT_STATUS 0x00)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 3721000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x00
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 3771000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x3c
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(53) @ 3801000: uvm_test_top.env.sb [sb] IRQ 1 (INT_STATUS 0x3c)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 3801000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x000000ff               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(53) @ 3811000: uvm_test_top.env.sb [sb] IRQ 0 (INT_STATUS 0x00)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 3861000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 3891000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x0000003c ACTUAL=0x0000003c MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 3921000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x000000ff               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 3941000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x00
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 3991000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x3c
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(53) @ 4021000: uvm_test_top.env.sb [sb] IRQ 1 (INT_STATUS 0x3c)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 4031000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x000000ff               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(53) @ 4041000: uvm_test_top.env.sb [sb] IRQ 0 (INT_STATUS 0x00)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 4091000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 4121000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x0000003c ACTUAL=0x0000003c MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 4151000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x000000ff               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 4171000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x00
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 4221000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x3c
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(53) @ 4251000: uvm_test_top.env.sb [sb] IRQ 1 (INT_STATUS 0x3c)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 4271000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x000000ff               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(53) @ 4281000: uvm_test_top.env.sb [sb] IRQ 0 (INT_STATUS 0x00)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 4331000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 4361000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x0000003c ACTUAL=0x0000003c MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 4391000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x000000ff               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 4411000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x00
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 4461000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x3c
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(53) @ 4491000: uvm_test_top.env.sb [sb] IRQ 1 (INT_STATUS 0x3c)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 4521000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x000000ff               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(53) @ 4531000: uvm_test_top.env.sb [sb] IRQ 0 (INT_STATUS 0x00)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 4581000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 4611000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x0000003c ACTUAL=0x0000003c MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 4641000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x000000ff               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 4661000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x00
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 4711000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x3c
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(53) @ 4741000: uvm_test_top.env.sb [sb] IRQ 1 (INT_STATUS 0x3c)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 4781000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x000000ff               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(53) @ 4791000: uvm_test_top.env.sb [sb] IRQ 0 (INT_STATUS 0x00)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 4841000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 4871000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x0000003c ACTUAL=0x0000003c MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 4901000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x000000ff               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 4931000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0xffffffff  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 4961000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 4991000: uvm_test_top.env.sb [sb] WRITE offset=0x18 data=0xffffffff  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 5021000: uvm_test_top.env.sb [sb] READ  offset=0x18: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 5051000: uvm_test_top.env.sb [sb] WRITE offset=0x1c data=0xffffffff  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 5081000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 5111000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 5141000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 5171000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x0000003c ACTUAL=0x0000003c MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 5201000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0xa128a8dc               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 5211000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x00 gpio_oe=0xdc (EXPECTED 0x00 0xdc)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 5221000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xcc
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 5231000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x0000003c ACTUAL=0x0000003c MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 5261000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x91aac768 (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 5291000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x000000dc ACTUAL=0x000000dc MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 5351000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x4411a728               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 5371000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xb7
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 5381000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x2359cde3  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(53) @ 5401000: uvm_test_top.env.sb [sb] IRQ 1 (INT_STATUS 0x20)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 5411000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000020 ACTUAL=0x00000020 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 5431000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x2b
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 5441000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x32443498               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 5451000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x98 gpio_oe=0xdc (EXPECTED 0x98 0xdc)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 5471000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000098 ACTUAL=0x00000098 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 5501000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x8b872205               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 5511000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x98 gpio_oe=0x05 (EXPECTED 0x98 0x05)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 5531000: uvm_test_top.env.sb [sb] READ  offset=0x18: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 5561000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000028 ACTUAL=0x00000028 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 5581000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xd0
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 5591000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 5621000: uvm_test_top.env.sb [sb] READ  offset=0x18: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 5651000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000028 ACTUAL=0x00000028 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 5671000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x4a
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 5691000: uvm_test_top.env.sb [sb] WRITE offset=0x18 data=0x3585f73a  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 5721000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x0000004a ACTUAL=0x0000004a MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 5751000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x022ddc7f  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 5781000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x20d60667               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 5791000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x98 gpio_oe=0x67 (EXPECTED 0x98 0x67)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 5801000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x8f
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 5821000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x063efae6               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 5831000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x98 gpio_oe=0xe6 (EXPECTED 0x98 0xe6)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 5851000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 5881000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x7be6de7e               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 5891000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x98 gpio_oe=0x7e (EXPECTED 0x98 0x7e)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 5911000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x0000008f ACTUAL=0x0000008f MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 5941000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x0000008f ACTUAL=0x0000008f MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 5961000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x39
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 5981000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x71857a06               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 6001000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xaf
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 6011000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000006 ACTUAL=0x00000006 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 6031000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x5a
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 6041000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xd2
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 6061000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000098 ACTUAL=0x00000098 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 6091000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000098 ACTUAL=0x00000098 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 6121000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x79ac8b53 (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 6151000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x5de34356               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 6161000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x56 gpio_oe=0x7e (EXPECTED 0x56 0x7e)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 6171000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xf6
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 6181000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000056 ACTUAL=0x00000056 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 6201000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x2e
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 6211000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x000000f6 ACTUAL=0x000000f6 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 6231000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x30
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 6251000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000006 ACTUAL=0x00000006 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 6281000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x3b660c2d (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 6301000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xfa
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 6321000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0xdb4f5a52               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 6351000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 6371000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x7a
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 6381000: uvm_test_top.env.sb [sb] READ  offset=0x18: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 6401000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x12
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 6431000: uvm_test_top.env.sb [sb] READ  offset=0x18: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 6461000: uvm_test_top.env.sb [sb] READ  offset=0x18: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 6491000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x0000002e ACTUAL=0x0000002e MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 6511000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xed
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 6521000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x7d5f4910               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 6541000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x15
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 6551000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 6571000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xd2
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 6581000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0xe3e98d3b               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 6591000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x3b gpio_oe=0x7e (EXPECTED 0x3b 0x7e)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 6611000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x0000007e ACTUAL=0x0000007e MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 6641000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x70f78d47               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 6651000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x47 gpio_oe=0x7e (EXPECTED 0x47 0x7e)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 6671000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0xce5d6e5f (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 6701000: uvm_test_top.env.sb [sb] READ  offset=0x18: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 6721000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xdd
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 6731000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000052 ACTUAL=0x00000052 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 6751000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x1d
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 6761000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x535d01ae               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 6781000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x45
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 6791000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x7c
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 6801000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x73
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 6821000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0xb8bc7417 (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 6851000: uvm_test_top.env.sb [sb] WRITE offset=0x18 data=0x392a3b39  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 6881000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000052 ACTUAL=0x00000052 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 6911000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0xb898be75               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 6921000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x75 gpio_oe=0x7e (EXPECTED 0x75 0x7e)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 6931000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x68
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 6941000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000052 ACTUAL=0x00000052 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 6971000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x0000007e ACTUAL=0x0000007e MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 6991000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xf7
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 7011000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0xc84a751e (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 7031000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x36
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 7041000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000052 ACTUAL=0x00000052 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 7061000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xba
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 7071000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x2d7a9557               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 7101000: uvm_test_top.env.sb [sb] WRITE offset=0x18 data=0x18363397  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 7121000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xd9
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 7131000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x24
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 7141000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x4b
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 7151000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000075 ACTUAL=0x00000075 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 7181000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x8ba2f1fa               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 7191000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0xfa gpio_oe=0x7e (EXPECTED 0xfa 0x7e)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 7211000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000057 ACTUAL=0x00000057 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 7241000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 7281000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000057 ACTUAL=0x00000057 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 7311000: uvm_test_top.env.sb [sb] WRITE offset=0x1c data=0x71e24514  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 7341000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0xb5c4fc49  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 7371000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x13044d88 (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 7391000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xa0
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 7401000: uvm_test_top.env.sb [sb] WRITE offset=0x1c data=0x2055d2bb  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 7431000: uvm_test_top.env.sb [sb] READ  offset=0x18: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 7451000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x87
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 7461000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x5f
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 7471000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x76666276 (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 7501000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xfc
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 7511000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x67
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 7521000: uvm_test_top.env.sb [sb] WRITE offset=0x1c data=0x59710c0e  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 7541000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x85
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 7551000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000067 ACTUAL=0x00000067 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 7581000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x0000007e ACTUAL=0x0000007e MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 7611000: uvm_test_top.env.sb [sb] READ  offset=0x18: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 7641000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 7671000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 7691000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xe2
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 7701000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x5e966dde               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 7711000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0xfa gpio_oe=0xde (EXPECTED 0xfa 0xde)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 7731000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 7761000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 7791000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x1b1d66bf               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 7801000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0xfa gpio_oe=0xbf (EXPECTED 0xfa 0xbf)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 7811000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x2a
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 7821000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x000000fa ACTUAL=0x000000fa MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 7851000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000057 ACTUAL=0x00000057 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 7881000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000057 ACTUAL=0x00000057 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 7901000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xc6
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 7911000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x000000fa ACTUAL=0x000000fa MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 7961000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x000000c6 ACTUAL=0x000000c6 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 7991000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 8021000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x000000fa ACTUAL=0x000000fa MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 8041000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xaf
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 8051000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x000000bf ACTUAL=0x000000bf MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 8071000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xcf
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 8081000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x4be49e70  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 8111000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x37
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 8121000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x20090a1b               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 8151000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x6010e6c8               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 8161000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0xfa gpio_oe=0xc8 (EXPECTED 0xfa 0xc8)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 8211000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 8241000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x22c1bdef (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 8271000: uvm_test_top.env.sb [sb] WRITE offset=0x18 data=0x2fb8a85a  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 8301000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000037 ACTUAL=0x00000037 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 8321000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xf0
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 8331000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x000000c8 ACTUAL=0x000000c8 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 8351000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xcf
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 8361000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x000000f0 ACTUAL=0x000000f0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 8401000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xec
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 8411000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x7d9527ec               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 8421000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0xec gpio_oe=0xc8 (EXPECTED 0xec 0xc8)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 8431000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x0f
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 8441000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x5022f4d1               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 8451000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0xd1 gpio_oe=0xc8 (EXPECTED 0xd1 0xc8)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 8461000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x81
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 8471000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000057 ACTUAL=0x00000057 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 8501000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0xe521feed  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 8521000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x98
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 8531000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xa6
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 8541000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x95
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 8551000: uvm_test_top.env.sb [sb] READ  offset=0x18: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 8571000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xdb
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 8581000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x000000c8 ACTUAL=0x000000c8 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 8621000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xba
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 8631000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x05
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 8651000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x000000c8 ACTUAL=0x000000c8 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 8671000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x41
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 8681000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x2b
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 8691000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 8721000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0xdf3fb284               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 8731000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x84 gpio_oe=0xc8 (EXPECTED 0x84 0xc8)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 8741000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xde
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 8751000: uvm_test_top.env.sb [sb] WRITE offset=0x18 data=0xa4b848de  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 8771000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xaf
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 8781000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x91
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 8791000: uvm_test_top.env.sb [sb] WRITE offset=0x1c data=0x2530ad5a  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 8811000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x54
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 8821000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xc1
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 8831000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0xbbe14467               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 8861000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0xbf9c90a1 (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 8881000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x51
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 8891000: uvm_test_top.env.sb [sb] READ  offset=0x18: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 8911000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xa3
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 8921000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000055 ACTUAL=0x00000055 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 8951000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x3a7d115f (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 8981000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 9001000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xdd
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 9021000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x000000dd ACTUAL=0x000000dd MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 9041000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x35
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 9051000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0xcef2f8ec (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 9101000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xb2
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 9111000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xb9
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 9121000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xae
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 9131000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 9161000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 9191000: uvm_test_top.env.sb [sb] READ  offset=0x18: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 9251000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0xf58fe912               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 9281000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x2c77cd7b               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 9311000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x667c70a6 (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 9341000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000004 ACTUAL=0x00000004 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 9361000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x0d
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 9371000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 9421000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000057 ACTUAL=0x00000057 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 9471000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000084 ACTUAL=0x00000084 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 9501000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000057 ACTUAL=0x00000057 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 9531000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x0000000d ACTUAL=0x0000000d MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 9561000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000057 ACTUAL=0x00000057 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 9611000: uvm_test_top.env.sb [sb] READ  offset=0x18: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 9641000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000084 ACTUAL=0x00000084 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 9661000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xb0
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 9671000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x000000c8 ACTUAL=0x000000c8 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 9701000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000015 ACTUAL=0x00000015 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 9721000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xb4
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 9731000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000057 ACTUAL=0x00000057 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 9751000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xf3
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 9771000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x55c629e5               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 9791000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xbf
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 9801000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xea
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 9811000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0xd0f76625               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 9841000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000084 ACTUAL=0x00000084 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 9871000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000056 ACTUAL=0x00000056 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 9891000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x8c
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 9911000: uvm_test_top.env.sb [sb] READ  offset=0x18: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 9941000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 9971000: uvm_test_top.env.sb [sb] WRITE offset=0x18 data=0x636ef2f9  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 9991000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xa6
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 10011000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x8c534e9d               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 10041000: uvm_test_top.env.sb [sb] READ  offset=0x18: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 10071000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x5351aa4b               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 10091000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x94
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 10101000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x53
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 10111000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x798f5504               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 10141000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000056 ACTUAL=0x00000056 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 10171000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000056 ACTUAL=0x00000056 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 10191000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x9b
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 10201000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x98b8ccee               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 10231000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 10261000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x8a509e7f               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 10271000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x84 gpio_oe=0x7f (EXPECTED 0x84 0x7f)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 10291000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 10321000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0xbe3c9124 (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 10351000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x46b266d0 (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 10381000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0xe196af11  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 10411000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x4895147e               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 10421000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x7e gpio_oe=0x7f (EXPECTED 0x7e 0x7f)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 10441000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0xd06b173a               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 10471000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x1eab28f5               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 10481000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x7e gpio_oe=0xf5 (EXPECTED 0x7e 0xf5)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 10491000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x08
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 10501000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x0000009b ACTUAL=0x0000009b MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 10531000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0xeb9cd103  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 10561000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x0000003a ACTUAL=0x0000003a MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 10581000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xd1
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 10591000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x6a
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 10601000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x000000d1 ACTUAL=0x000000d1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 10631000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x0000007e ACTUAL=0x0000007e MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 10651000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x04
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 10661000: uvm_test_top.env.sb [sb] WRITE offset=0x1c data=0x92c7a8d3  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 10681000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xd0
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 10691000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xfb
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 10701000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x57
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 10711000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x0f
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 10721000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 10741000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x6b
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 10761000: uvm_test_top.env.sb [sb] WRITE offset=0x18 data=0x7fe3a926  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 10781000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x9e
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 10791000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x87ec7394               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 10801000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x7e gpio_oe=0x94 (EXPECTED 0x7e 0x94)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 10821000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x0000007e ACTUAL=0x0000007e MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 10851000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x7baf9951               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 10861000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x51 gpio_oe=0x94 (EXPECTED 0x51 0x94)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 10881000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x0000003a ACTUAL=0x0000003a MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 10901000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xcf
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 10921000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x741561a2  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 10941000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xe2
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 10961000: uvm_test_top.env.sb [sb] READ  offset=0x18: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 10981000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xc9
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 10991000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0xff926f3e               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 11001000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x51 gpio_oe=0x3e (EXPECTED 0x51 0x3e)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 11021000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x0000003e ACTUAL=0x0000003e MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 11051000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 11071000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xd4
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 11091000: uvm_test_top.env.sb [sb] WRITE offset=0x1c data=0x9e8e7354  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 11121000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x000000d4 ACTUAL=0x000000d4 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 11151000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0xfb4bac70               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 11181000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x848da5a1               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 11211000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x45648a0f               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(53) @ 11221000: uvm_test_top.env.sb [sb] IRQ 0 (INT_STATUS 0x00)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 11241000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x82a77633               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 11261000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x6f
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 11271000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x000000d4 ACTUAL=0x000000d4 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(53) @ 11291000: uvm_test_top.env.sb [sb] IRQ 1 (INT_STATUS 0x21)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 11301000: uvm_test_top.env.sb [sb] WRITE offset=0x18 data=0x4398c696  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 11321000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xa7
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 11341000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000051 ACTUAL=0x00000051 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 11371000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x000000a1 ACTUAL=0x000000a1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 11401000: uvm_test_top.env.sb [sb] WRITE offset=0x18 data=0xa9680172  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 11421000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x0c
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 11441000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x000000a1 ACTUAL=0x000000a1 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 11471000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 11501000: uvm_test_top.env.sb [sb] READ  offset=0x18: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 11551000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 11581000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x986f88f2 (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 11601000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x40
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 11611000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x3674bd32               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 11621000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x32 gpio_oe=0x3e (EXPECTED 0x32 0x3e)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 11641000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x526a96cc               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 11671000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x0000003e ACTUAL=0x0000003e MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 11701000: uvm_test_top.env.sb [sb] READ  offset=0x18: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 11731000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x3e952f8e (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 11761000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0xc861a5a0               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 11771000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0xa0 gpio_oe=0x3e (EXPECTED 0xa0 0x3e)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 11791000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x000000cc ACTUAL=0x000000cc MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 11841000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 11871000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x6e32f96c               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 11881000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0xa0 gpio_oe=0x6c (EXPECTED 0xa0 0x6c)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 11901000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 11921000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xcb
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 11931000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xaf
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 11951000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x79e44f30               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 11961000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x30 gpio_oe=0x6c (EXPECTED 0x30 0x6c)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 11981000: uvm_test_top.env.sb [sb] READ  offset=0x18: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 12011000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000030 ACTUAL=0x00000030 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 12041000: uvm_test_top.env.sb [sb] WRITE offset=0x1c data=0x677f5946  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 12061000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x28
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 12071000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x4a
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 12111000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 12131000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x11
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 12141000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x0000004a ACTUAL=0x0000004a MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 12161000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x37
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 12171000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x000000cc ACTUAL=0x000000cc MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 12201000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0xd9c0c32b  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 12231000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000030 ACTUAL=0x00000030 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 12261000: uvm_test_top.env.sb [sb] WRITE offset=0x18 data=0xfd16bd9a  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 12281000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xe3
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 12301000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0xf1d4723e               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 12321000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x9a
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 12331000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xb0
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 12341000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000030 ACTUAL=0x00000030 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 12361000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xd0
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 12371000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x462a5580               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 12401000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x961a47e5               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(50) @ 12411000: uvm_test_top.env.sb [sb] OUTPUT gpio_out=0x30 gpio_oe=0xe5 (EXPECTED 0x30 0xe5)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 12431000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x0000003e ACTUAL=0x0000003e MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 12451000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x86
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 12461000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x000000d0 ACTUAL=0x000000d0 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 12481000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xa3
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 12491000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 12521000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 12541000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xdf
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 12551000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 12571000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0xf7
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 12581000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0xcab06ee6 (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 12611000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 12641000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000030 ACTUAL=0x00000030 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 12671000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x000000f7 ACTUAL=0x000000f7 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 12691000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x0c
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 12701000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x5e
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 12711000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x74
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(95) @ 12721000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x5af7175a               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(77) @ 12751000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000074 ACTUAL=0x00000074 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(48) @ 12771000: uvm_test_top.env.sb [sb] PIN gpio_in changed to 0x33
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 12901000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/cov/gp_cov.sv(59) @ 12901000: uvm_test_top.env.cov [cov] cg_access=100.0% cg_state=100.0%
+# UVM_INFO D:/CE435/ip-verification/apb_gpio/tb/chk/gp_sb.sv(106) @ 12901000: uvm_test_top.env.sb [sb] summary: reads=199 read_matched=199 read_mismatched=0 writes=142 unmapped_accesses=80 check_errors=0 clear_vs_edge_collisions=5 irq_rises=9
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  560
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [cov]     1
+# [sb]   555
+# ** Note: $finish    : C:/questasim64_10.2c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 12901 ns  Iteration: 55  Instance: /top
