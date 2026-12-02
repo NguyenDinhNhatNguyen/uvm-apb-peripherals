@@ -1,0 +1,23 @@
+# Licenses and sources
+
+This repository holds UVM testbenches. Each IP folder has a `dut/` folder with the design under test (DUT) and a `tb/` folder with the testbench.
+
+## Design under test
+
+| IP | DUT source | License | Notes |
+|---|---|---|---|
+| `uart_rx` | `receiver.v` and `transmitter.v`, copyright 2023 Chandra prakash | MIT (`uart_rx/dut/LICENSE.txt`) | Used unchanged. `dut/bugs/receiver_bug.v` is a copy with one deliberate bug for bug-injection |
+| `spi_master` | OpenCores SPI Master core by Simon Srot, APB interface added by Mark Peryer, spec rev 0.7 | LGPL v2.1 or later (text in the header of each RTL file) | Used unchanged. `dut/bugs/spi_shift_bug.v` is a copy with one deliberate bug |
+
+Files written for this repository (RTL of the later IPs) are marked in their own README.
+
+## Testbench
+
+The testbench code was written by the repository owner, with the folder layout (`tlm`, `cfg`, `agt`, `chk`, `env`, `tst`), the `Makefile` and `env.sh` style taken from a university course skeleton (CE435). The contact details of the course instructor were removed from the headers.
+
+Owner license for the testbench code: TBD by the repository owner (for example MIT).
+
+## Before publishing
+
+- Check that the course allows publishing lab work.
+- Keep the DUT license files and header notices.
