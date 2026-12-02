@@ -1,4 +1,6 @@
-# IP verification with UVM
+# UVM-IP-Verification
+
+Author: Nguyen Dinh Nhat Nguyen
 
 UVM testbenches for small open-source IP blocks. Every testbench checks data with a reference and an actual path, prints clear `STIMULUS`, `EXPECTED`, `ACTUAL`, `MATCHED` or `MISMATCHED` lines, and has a bug-injection run that proves the testbench can fail.
 
@@ -6,7 +8,7 @@ UVM testbenches for small open-source IP blocks. Every testbench checks data wit
 |---|---|---|
 | [uart_rx](uart_rx) | UART receiver, 8N1, functional coverage, SVA, error injection | Done |
 | [spi_master](spi_master) | OpenCores SPI master, APB side, outbound and inbound paths | Done |
-| uart_tx | UART transmitter | Planned |
+| [uart_tx](uart_tx) | UART transmitter, SVA timing checks, busy-DV test, two bug-injection runs | Done |
 | sync_fifo | Synchronous FIFO | Planned |
 | apb_gpio | APB GPIO | Planned |
 | mux | Serializing mux, own RTL | Planned |
