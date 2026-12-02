@@ -34,4 +34,4 @@ Sample logs are in `<ip>/results/`.
 
 ## License
 
-See [LICENSE-NOTES.md](LICENSE-NOTES.md).
+MIT for the testbench code and the RTL written for this repository, see [LICENSE](LICENSE). The third-party DUTs keep their own licenses, see [LICENSE-NOTES.md](LICENSE-NOTES.md).

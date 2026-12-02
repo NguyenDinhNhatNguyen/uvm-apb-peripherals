@@ -9,9 +9,9 @@ This repository holds UVM testbenches. Each IP folder has a `dut/` folder with t
 | `uart_rx` | `receiver.v` and `transmitter.v`, copyright 2023 Chandra prakash | MIT (`uart_rx/dut/LICENSE.txt`) | Used unchanged. `dut/bugs/receiver_bug.v` is a copy with one deliberate bug for bug-injection |
 | `spi_master` | OpenCores SPI Master core by Simon Srot, APB interface added by Mark Peryer, spec rev 0.7 | LGPL v2.1 or later (text in the header of each RTL file) | Used unchanged. `dut/bugs/spi_shift_bug.v` is a copy with one deliberate bug |
 | `uart_tx` | `transmitter.v`, copyright 2023 Chandra prakash | MIT (`uart_tx/dut/LICENSE.txt`) | Used unchanged. `dut/bugs/` holds two copies with one deliberate bug each |
-| `sync_fifo` | `sync_fifo.sv` written for this repository | Same license as the testbench code (TBD by the repository owner) | Specification in `sync_fifo/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
-| `apb_gpio` | `apb_gpio.sv` written for this repository | Same license as the testbench code (TBD by the repository owner) | Specification in `apb_gpio/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
-| `mux` | `mux.sv` written for this repository from `mux/docs/spec.md` | Same license as the testbench code (TBD by the repository owner) | Same module name and ports as the course mux. The course RTL is not copied into this repository. `dut/bugs/` holds two copies with one deliberate bug each |
+| `sync_fifo` | `sync_fifo.sv` written for this repository | Same license as the testbench code (MIT, see the `LICENSE` file) | Specification in `sync_fifo/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
+| `apb_gpio` | `apb_gpio.sv` written for this repository | Same license as the testbench code (MIT, see the `LICENSE` file) | Specification in `apb_gpio/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
+| `mux` | `mux.sv` written for this repository from `mux/docs/spec.md` | Same license as the testbench code (MIT, see the `LICENSE` file) | Same module name and ports as the course mux. The course RTL is not copied into this repository. `dut/bugs/` holds two copies with one deliberate bug each |
 
 Files written for this repository (RTL of the later IPs) are marked in their own README.
 
@@ -19,7 +19,7 @@ Files written for this repository (RTL of the later IPs) are marked in their own
 
 The testbench code was written by the repository owner, with the folder layout (`tlm`, `cfg`, `agt`, `chk`, `env`, `tst`), the `Makefile` and `env.sh` style taken from a university course skeleton (CE435). The contact details of the course instructor were removed from the headers.
 
-Owner license for the testbench code: TBD by the repository owner (for example MIT).
+The testbench code, the RTL written for this repository and the documentation are under the MIT license in the `LICENSE` file at the root. The MIT license of the root does not replace the licenses of the third-party DUTs above: `uart_rx/dut` and `uart_tx/dut` stay MIT (Chandra prakash) and `spi_master/dut` stays LGPL v2.1 or later. The `Makefile`, `env.sh` and `*_pkg.svh` files follow a course skeleton, so the repository owner should confirm with the course that publishing them under MIT is allowed.
 
 ## Before publishing
 
