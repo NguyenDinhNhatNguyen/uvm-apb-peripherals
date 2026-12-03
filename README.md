@@ -12,12 +12,26 @@ UVM testbenches for small open-source IP blocks. Every testbench checks data wit
 | [sync_fifo](sync_fifo) | Synchronous FIFO, own RTL, spec and test plan first, queue reference model, SVA, coverage cross, two bug-injection runs | Done |
 | [apb_gpio](apb_gpio) | APB GPIO with interrupts, own RTL, register and pin reference model, synchronizer timing check, two bug-injection runs | Done |
 | [mux](mux) | Serializing mux, own RTL, queue reference model, also runs against the course mux, two bug-injection runs | Done |
+| [arbiter](arbiter) | Round-robin arbiter, own RTL, expected-grant model, starvation check, two bug-injection runs | Done |
+| [alu](alu) | 8 bit ALU with a 2 stage pipeline, own RTL, reference function, flag coverage, two bug-injection runs | Done |
+| [sync_ram](sync_ram) | Simple dual-port RAM, own RTL, read-first memory model, two bug-injection runs | Done |
+| [crc8](crc8) | CRC-8 generator, own RTL, model by polynomial division and the catalogue check value 0xF4, two bug-injection runs | Done |
+| [apb_timer](apb_timer) | APB timer and PWM, own RTL, cycle accurate model and PWM width measurement, two bug-injection runs | Done |
+| [watchdog](watchdog) | APB watchdog with a key, own RTL, cycle accurate model and expiry period measurement, two bug-injection runs | Done |
+| [async_fifo](async_fifo) | Asynchronous FIFO with two independent clocks, own RTL, four clock configurations, two bug-injection runs | Done |
 
 ## Tools
 
 Tested with Questa 10.2c (local) and Questa 2021.2 (UART and SPI only, UVM 1.1d). Not tested with other simulators.
 
 ## Run
+
+All IPs in one command (normal runs and bug-injection runs, prints a table):
+
+```
+./run_all.sh              # about 10 to 15 minutes with Questa
+./run_all.sh arbiter alu  # only the IPs named
+```
 
 Each IP has a script that needs no `make`:
 

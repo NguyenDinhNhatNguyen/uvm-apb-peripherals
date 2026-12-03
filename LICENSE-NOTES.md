@@ -12,6 +12,13 @@ This repository holds UVM testbenches. Each IP folder has a `dut/` folder with t
 | `sync_fifo` | `sync_fifo.sv` written for this repository | Same license as the testbench code (MIT, see the `LICENSE` file) | Specification in `sync_fifo/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
 | `apb_gpio` | `apb_gpio.sv` written for this repository | Same license as the testbench code (MIT, see the `LICENSE` file) | Specification in `apb_gpio/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
 | `mux` | `mux.sv` written for this repository from `mux/docs/spec.md` | Same license as the testbench code (MIT, see the `LICENSE` file) | Same module name and ports as the course mux. The course RTL is not copied into this repository. `dut/bugs/` holds two copies with one deliberate bug each |
+| `arbiter` | `arbiter.sv` written for this repository | MIT, see the `LICENSE` file | Specification in `arbiter/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
+| `alu` | `alu.sv` written for this repository | MIT, see the `LICENSE` file | Specification in `alu/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
+| `sync_ram` | `sync_ram.sv` written for this repository | MIT, see the `LICENSE` file | Specification in `sync_ram/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
+| `crc8` | `crc8.sv` written for this repository | MIT, see the `LICENSE` file | Specification in `crc8/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
+| `apb_timer` | `apb_timer.sv` written for this repository | MIT, see the `LICENSE` file | Specification in `apb_timer/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
+| `watchdog` | `apb_wdt.sv` written for this repository | MIT, see the `LICENSE` file | Specification in `watchdog/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
+| `async_fifo` | `async_fifo.sv` written for this repository | MIT, see the `LICENSE` file | Specification in `async_fifo/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
 
 Files written for this repository (RTL of the later IPs) are marked in their own README.
 

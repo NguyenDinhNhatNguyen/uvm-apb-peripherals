@@ -1,0 +1,1077 @@
+Reading C:/questasim64_10.2c/tcl/vsim/pref.tcl 
+
+# 10.2c
+
+# vsim +UVM_TESTNAME=wd_demo_test -coverage -do cov.do -c -sv_seed random vopt_top 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.wd_cfg_pkg(fast)
+# Loading work.wd_tlm_pkg(fast)
+# Loading work.wd_seq_pkg(fast)
+# Loading work.wd_chk_pkg(fast)
+# Loading work.wd_agent_pkg(fast)
+# Loading work.wd_env_pkg(fast)
+# Loading work.wd_test_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.clk_rst_if(fast)
+# Loading work.wdt_if(fast)
+# Loading work.apb_wdt(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.2c/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# 
+# Sv_Seed = 1893229710
+# do cov.do 
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.2
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test wd_demo_test...
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 151000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 181000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 211000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 241000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 271000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 301000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0xfffffffe               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 331000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 361000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0xffffffff               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 391000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x0000ffff ACTUAL=0x0000ffff MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 421000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0xffffffff (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 451000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 481000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000000               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 511000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000006               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 541000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000001               (stored)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 571000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000004 ACTUAL=0x00000005 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 601000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000001 ACTUAL=0x00000002 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 611000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 621000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 6)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 631000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 5)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 631000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 641000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000004 ACTUAL=0x00000006 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 681000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000000 ACTUAL=0x00000002 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 681000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 691000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 6)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 711000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 4)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 711000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 8 clocks, TIMEOUT 6 + 1  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 721000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000003 ACTUAL=0x00000006 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 751000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 761000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 6)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 761000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000006 ACTUAL=0x00000002 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 791000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 791000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 8 clocks, TIMEOUT 6 + 1  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 801000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000002 ACTUAL=0x00000006 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 821000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 831000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 6)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 841000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000005 ACTUAL=0x00000002 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 871000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 871000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 8 clocks, TIMEOUT 6 + 1  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 881000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000001 ACTUAL=0x00000006 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 891000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 901000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 6)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 921000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000004 ACTUAL=0x00000002 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 951000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 1)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 951000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 8 clocks, TIMEOUT 6 + 1  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 961000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000000 ACTUAL=0x00000006 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 961000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 971000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 6)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 1001000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000003 ACTUAL=0x00000002 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 1031000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 0)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 1031000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 8 clocks, TIMEOUT 6 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 1031000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 1041000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 6)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 1041000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000006 ACTUAL=0x00000006 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 1081000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000002 ACTUAL=0x00000002 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 1101000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 1111000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 8 clocks, TIMEOUT 6 + 1  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 1121000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000005 ACTUAL=0x00000006 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 1161000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000001 ACTUAL=0x00000002 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 1171000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 1181000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 6)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 1191000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 5)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 1191000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 8 clocks, TIMEOUT 6 + 1  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 1201000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000004 ACTUAL=0x00000006 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 1241000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 1241000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 1251000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 6)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 1271000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 4)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 1271000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 8 clocks, TIMEOUT 6 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 1271000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000000               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 1301000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 1311000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 1321000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 6)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 1331000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000001               (stored)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 1351000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 1351000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 8 clocks, TIMEOUT 6 + 1  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 1361000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000000 ACTUAL=0x00000001 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 1381000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 1391000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 6)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 1391000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000000               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 1421000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x0000000c               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 1451000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000001               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 1501000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 1531000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x0000000a ACTUAL=0x0000000b MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 1581000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 1611000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x0000000a ACTUAL=0x0000000b MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 1661000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 1691000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x0000000a ACTUAL=0x0000000b MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 1741000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 1771000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x0000000a ACTUAL=0x0000000b MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 1821000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 1851000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x0000000a ACTUAL=0x0000000b MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 1901000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 1931000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x0000000a ACTUAL=0x0000000b MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 2031000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 2041000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 12)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 2051000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 11)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 2051000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 2161000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 2171000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 12)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 2191000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 10)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 2191000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 14 clocks, TIMEOUT 12 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 2261000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 2291000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000001               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 2291000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 2301000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 12)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 2321000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000003               (stored)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 2331000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 9)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 2331000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 14 clocks, TIMEOUT 12 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 2351000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 2381000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 2411000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 2441000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 2471000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 2501000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 2531000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 2541000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 2551000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 2561000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 2561000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 2561000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000003               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 2581000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 2591000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 2601000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 2641000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(160) @ 2641000: uvm_test_top.env.sb [sb] KICK in the same clock as the expiry: the kick wins
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 2681000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(160) @ 2681000: uvm_test_top.env.sb [sb] KICK in the same clock as the expiry: the kick wins
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 2721000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(160) @ 2721000: uvm_test_top.env.sb [sb] KICK in the same clock as the expiry: the kick wins
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 2761000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(160) @ 2761000: uvm_test_top.env.sb [sb] KICK in the same clock as the expiry: the kick wins
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 2801000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(160) @ 2801000: uvm_test_top.env.sb [sb] KICK in the same clock as the expiry: the kick wins
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 2831000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000001 ACTUAL=0x00000000 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 2841000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 2851000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 2861000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 2861000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 2861000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000003               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 2881000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 2891000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 2911000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 1)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 2911000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 5 clocks, TIMEOUT 3 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 2911000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 2951000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 2961000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 2961000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 3001000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 3011000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 3011000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 3051000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 3061000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 3061000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 3101000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 3111000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 3111000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 3151000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 3161000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 3161000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 3191000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 3201000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 3211000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 3221000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 3221000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 3221000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000003               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 3241000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 3251000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 3271000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 1)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 3271000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 5 clocks, TIMEOUT 3 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 3281000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(160) @ 3281000: uvm_test_top.env.sb [sb] KICK in the same clock as the expiry: the kick wins
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 3321000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 3331000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 3341000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 3341000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 3341000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 3381000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 3391000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 3401000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 3401000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 3401000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 3441000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 3451000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 3461000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 3461000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 3461000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 3501000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 3511000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 3521000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 3521000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 3521000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 3561000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 3571000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 3581000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 3581000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 3581000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 3611000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 3621000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 3631000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 3641000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 3641000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 3641000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000003               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 3661000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 3671000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 3691000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 1)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 3691000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 5 clocks, TIMEOUT 3 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 3701000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 3711000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 3711000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 3751000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 3761000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 3771000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 3771000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 3781000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 3821000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 3831000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 3841000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 3841000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 3851000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 3891000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 3901000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 3911000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 3911000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 3921000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 3961000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 3971000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 3981000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 3981000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 3991000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 4031000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 4041000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 4051000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 4051000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 4061000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 4091000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 4101000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 4111000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 4121000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 4121000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 4121000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000003               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 4141000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 4151000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 4171000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 1)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 4171000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 5 clocks, TIMEOUT 3 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 4181000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 4191000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 4201000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 4241000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 4251000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 4261000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 4261000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 4281000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(160) @ 4281000: uvm_test_top.env.sb [sb] KICK in the same clock as the expiry: the kick wins
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 4321000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 4331000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 4341000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 4341000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 4361000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(160) @ 4361000: uvm_test_top.env.sb [sb] KICK in the same clock as the expiry: the kick wins
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 4401000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 4411000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 4421000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 4421000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 4441000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(160) @ 4441000: uvm_test_top.env.sb [sb] KICK in the same clock as the expiry: the kick wins
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 4481000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 4491000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 4501000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 4501000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 4521000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(160) @ 4521000: uvm_test_top.env.sb [sb] KICK in the same clock as the expiry: the kick wins
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 4561000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 4571000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 4581000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 4581000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 4601000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(160) @ 4601000: uvm_test_top.env.sb [sb] KICK in the same clock as the expiry: the kick wins
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 4631000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 4641000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 4651000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 4661000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 4661000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 4661000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000003               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 4681000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 4691000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 4711000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 1)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 4711000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 5 clocks, TIMEOUT 3 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 4721000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 4731000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 4751000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 4791000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 4801000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 4811000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 4811000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 4831000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 4841000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 4841000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 4881000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 4891000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 4901000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 4901000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 4921000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 4931000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 4931000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 4971000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 4981000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 4991000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 4991000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 5011000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5021000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 5021000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 5061000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5071000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5081000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 5081000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 5101000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5111000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 5111000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 5151000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5161000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5171000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 5171000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 5191000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5201000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 5201000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 5231000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 5241000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5251000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5261000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 5261000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 5261000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000003               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 5281000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5291000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5311000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 1)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 5311000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 5 clocks, TIMEOUT 3 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 5321000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5331000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5361000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 0)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 5361000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 5 clocks, TIMEOUT 3 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 5361000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(160) @ 5361000: uvm_test_top.env.sb [sb] KICK in the same clock as the expiry: the kick wins
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 5401000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5411000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5421000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 5421000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 5441000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5451000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 5461000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 5501000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5511000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5521000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 5521000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 5541000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5551000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 5561000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 5601000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5611000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5621000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 5621000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 5641000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5651000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 5661000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 5701000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5711000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5721000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 5721000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 5741000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5751000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 5761000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 5801000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5811000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5821000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 5821000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 5841000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5851000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 5861000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 5891000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 5901000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5911000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5921000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 5921000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 5921000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000003               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 5941000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5951000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5971000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 1)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 5971000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 5 clocks, TIMEOUT 3 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 5981000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 5991000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6021000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 0)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 6021000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 5 clocks, TIMEOUT 3 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 6021000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6031000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 6031000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 6071000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6081000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6091000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 6091000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 6111000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6121000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6141000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 1)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 6141000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 5 clocks, TIMEOUT 3 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 6141000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 6181000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6191000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6201000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 6201000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 6221000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6231000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6251000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 1)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 6251000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 5 clocks, TIMEOUT 3 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 6251000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 6291000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6301000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6311000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 6311000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 6331000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6341000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6361000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 1)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 6361000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 5 clocks, TIMEOUT 3 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 6361000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 6401000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6411000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6421000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 6421000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 6441000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6451000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6471000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 1)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 6471000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 5 clocks, TIMEOUT 3 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 6471000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 6511000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6521000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6531000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 6531000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 6551000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6561000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6581000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 1)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 6581000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 5 clocks, TIMEOUT 3 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 6581000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 6611000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 6621000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6631000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6641000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 6641000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 6641000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000003               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 6661000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6671000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6691000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 1)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 6691000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 5 clocks, TIMEOUT 3 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 6701000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6711000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6741000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 0)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 6741000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 5 clocks, TIMEOUT 3 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 6741000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6751000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 6761000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 6801000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6811000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6821000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 6821000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 6841000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6851000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6871000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 1)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 6871000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 5 clocks, TIMEOUT 3 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 6881000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(160) @ 6881000: uvm_test_top.env.sb [sb] KICK in the same clock as the expiry: the kick wins
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 6921000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6931000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6941000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 6941000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 6961000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6971000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 6991000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 1)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 6991000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 5 clocks, TIMEOUT 3 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 7001000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(160) @ 7001000: uvm_test_top.env.sb [sb] KICK in the same clock as the expiry: the kick wins
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 7041000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 7051000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 7061000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 7061000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 7081000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 7091000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 7111000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 1)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 7111000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 5 clocks, TIMEOUT 3 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 7121000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(160) @ 7121000: uvm_test_top.env.sb [sb] KICK in the same clock as the expiry: the kick wins
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 7161000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 7171000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 7181000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 7181000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 7201000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 7211000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 7231000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 1)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 7231000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 5 clocks, TIMEOUT 3 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 7241000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(160) @ 7241000: uvm_test_top.env.sb [sb] KICK in the same clock as the expiry: the kick wins
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 7281000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 7291000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 7301000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 7301000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 7321000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 7331000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 7351000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 1)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 7351000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 5 clocks, TIMEOUT 3 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 7361000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(160) @ 7361000: uvm_test_top.env.sb [sb] KICK in the same clock as the expiry: the kick wins
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 7391000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 7401000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 7411000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 7421000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 7421000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 7421000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000003               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 7441000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 7451000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 7451000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000000               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 7481000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x0000000f               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 7511000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000001               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 7541000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x00000000      (KICK, wrong key)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 7571000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x0000000a ACTUAL=0x0000000b MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 7601000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000003 ACTUAL=0x00000002 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 7631000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a4      (KICK, wrong key)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 7661000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000001 ACTUAL=0x00000002 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 7671000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 7681000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 15)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 7691000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 14)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 7691000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 7691000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000003 ACTUAL=0x00000003 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 7721000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x0000005a      (KICK, wrong key)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 7751000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000008 ACTUAL=0x0000000a MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 7781000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000003 ACTUAL=0x00000003 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 7811000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000ff      (KICK, wrong key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 7831000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 7841000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 15)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 7841000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x0000000f ACTUAL=0x00000001 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 7861000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 13)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 7861000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 7871000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000003 ACTUAL=0x00000003 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 7901000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x12345600      (KICK, wrong key)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 7931000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000006 ACTUAL=0x00000009 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 7961000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000003 ACTUAL=0x00000003 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 7991000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0xffffffa4      (KICK, wrong key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 7991000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 8001000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 15)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 8021000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x0000000d ACTUAL=0x00000000 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 8031000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 12)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 8031000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 8051000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000003 ACTUAL=0x00000003 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 8081000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000003               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 8111000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 8141000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000000               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 8171000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x00000000      (KICK, wrong key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 8201000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000002 ACTUAL=0x00000002 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 8231000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a4      (KICK, wrong key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 8261000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000002 ACTUAL=0x00000002 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 8291000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x0000005a      (KICK, wrong key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 8321000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000002 ACTUAL=0x00000002 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 8351000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000ff      (KICK, wrong key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 8381000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000002 ACTUAL=0x00000002 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 8411000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x12345600      (KICK, wrong key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 8441000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000002 ACTUAL=0x00000002 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 8471000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0xffffffa4      (KICK, wrong key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 8501000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000002 ACTUAL=0x00000002 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 8531000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000002               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 8561000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 8591000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000001               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 8621000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 8651000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000009               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 8681000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000001               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 8741000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000000               (stored)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 8771000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000003 ACTUAL=0x00000004 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 8921000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000003 ACTUAL=0x00000004 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 8951000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x000000a5      (KICK, right key)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 8981000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000003 ACTUAL=0x00000004 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 9011000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0xffffffff  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 9041000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 9071000: uvm_test_top.env.sb [sb] WRITE offset=0x18 data=0xffffffff  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 9101000: uvm_test_top.env.sb [sb] READ  offset=0x18: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 9131000: uvm_test_top.env.sb [sb] WRITE offset=0x1c data=0xffffffff  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 9161000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 9191000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 9221000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x00000009 ACTUAL=0x00000009 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 9251000: uvm_test_top.env.sb [sb] WRITE offset=0x1c data=0x037f844a  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 9281000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x00000009 ACTUAL=0x00000009 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 9311000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0xdc64e84d      (KICK, wrong key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 9471000: uvm_test_top.env.sb [sb] WRITE offset=0x1c data=0x65be4f6e  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 9501000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0xef547108               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 9531000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000001               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 9561000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 9681000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 9751000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 9781000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x865089a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 9811000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0xdb73a3ca      (KICK, wrong key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 9921000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 9951000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 9981000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x9ebee0f7               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 10001000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 10011000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 1)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 10021000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 0)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 10021000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 10021000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 10031000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 1)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 10041000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 10051000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 3 clocks, TIMEOUT 1 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 10061000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 10071000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 1)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 10081000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 0)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 10081000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 3 clocks, TIMEOUT 1 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 10081000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 10091000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 1)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 10101000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 10111000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 3 clocks, TIMEOUT 1 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 10121000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 10131000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 1)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 10131000: uvm_test_top.env.sb [sb] WRITE offset=0x1c data=0x09801b69  (unmapped, no effect)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 10141000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 0)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 10141000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 3 clocks, TIMEOUT 1 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 10141000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 10151000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 1)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 10161000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x8b6322fc               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 10161000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 10171000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 3 clocks, TIMEOUT 1 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 10181000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 10191000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 1)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 10201000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 0)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 10201000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 3 clocks, TIMEOUT 1 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 10201000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 10211000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 1)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 10221000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 10231000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 3 clocks, TIMEOUT 1 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 10241000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 10241000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 10251000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 1)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 10261000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 0)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 10261000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 3 clocks, TIMEOUT 1 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 10261000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 10271000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 1)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 10271000: uvm_test_top.env.sb [sb] READ  offset=0x18: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 10281000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 10291000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 3 clocks, TIMEOUT 1 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 10301000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000008               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 10301000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 10311000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 1)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 10321000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 0)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 10321000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 3 clocks, TIMEOUT 1 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 10321000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 10331000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 8)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 10331000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x419830f1      (KICK, wrong key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 10361000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0xa0bd2201 (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 10391000: uvm_test_top.env.sb [sb] WRITE offset=0x18 data=0x8a4d5909  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 10411000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 10421000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 10461000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x2221dfe8      (KICK, wrong key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 10501000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 10511000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 8)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 10521000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 7)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 10521000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 10531000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0xd235ce20               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 10561000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000005               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 10631000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x23d92e52               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 10661000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 10691000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0xe4bf9eae               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 10721000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x842b0ca5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 10751000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 10781000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 10811000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x0000000a               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 10841000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0xdadd587f      (KICK, wrong key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 10871000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000003 ACTUAL=0x00000003 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 10901000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x7a07efcf               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 11091000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x5b18c84b      (KICK, wrong key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 11121000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x4e038d0e      (KICK, wrong key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 11151000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0xf1aae5ec               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 11181000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x0000000a ACTUAL=0x0000000a MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 11211000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x978bcfa5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 11241000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 11271000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000005 ACTUAL=0x00000007 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 11301000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000006               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 11331000: uvm_test_top.env.sb [sb] READ  offset=0x18: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 11361000: uvm_test_top.env.sb [sb] READ  offset=0x18: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 11391000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0xbd730805      (KICK, wrong key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 11491000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x774520ab      (KICK, wrong key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 11521000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000004               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 11631000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 11741000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x4b716710      (KICK, wrong key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 11771000: uvm_test_top.env.sb [sb] WRITE offset=0x18 data=0x5f1c1a80  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 11991000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0xc151edd8               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 12091000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x17b1115f (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 12121000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x92e10aa5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 12151000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 12181000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0xe88f06e5               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 12231000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 12241000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 4)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 12241000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 12251000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 12251000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 12281000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 12291000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 4)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 12311000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 12311000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 6 clocks, TIMEOUT 4 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 12321000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x00000004 ACTUAL=0x00000004 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 12331000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 12341000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 4)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 12351000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x69401a28               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 12381000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x87f5a373      (KICK, wrong key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 12411000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x139901e3 (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 12441000: uvm_test_top.env.sb [sb] WRITE offset=0x1c data=0xa0d73208  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 12471000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0xb350c492               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 12501000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x33f4d466               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 12721000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 12751000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0xc9d651ee (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 12781000: uvm_test_top.env.sb [sb] WRITE offset=0x1c data=0x65799077  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 12811000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x9346bab0      (KICK, wrong key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 12881000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0xfeec22b3               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 12971000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 13001000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 13031000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x1d1e5fde      (KICK, wrong key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 13061000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x0eca54e8               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 13091000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 13161000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 13191000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 13221000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 13331000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0xc2c0c7ec (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 13361000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0xf85d3538               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 13391000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x6fefabe0               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 13421000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x813567a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 13451000: uvm_test_top.env.sb [sb] WRITE offset=0x18 data=0xc9481369  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 13481000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0xf6610755               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 13531000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 13541000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 4)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 13551000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 13551000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 13551000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x8c147a40               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 13581000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0xc0b9e2cd               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 13581000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 13591000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 4)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 13611000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 13611000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 13631000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 13641000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 4)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 13651000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x00000004 ACTUAL=0x00000004 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 13671000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 1)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 13671000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 6 clocks, TIMEOUT 4 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 13681000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 13691000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 4)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 13731000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 0)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 13731000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 6 clocks, TIMEOUT 4 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 13731000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 13731000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 13741000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 4)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 13781000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 13791000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 6 clocks, TIMEOUT 4 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 13831000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 13841000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 4)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 13841000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x5a033257 (read only, no effect)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 13851000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 13851000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 6 clocks, TIMEOUT 4 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 13871000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x00000004 ACTUAL=0x00000004 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 13881000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 13891000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 4)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 13901000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000003               (stored)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 13911000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 13911000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 6 clocks, TIMEOUT 4 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 13931000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x558cdda2               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 13931000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 13941000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 13961000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x2919f867      (KICK, wrong key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 13991000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x0a88b95e               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 14021000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 14051000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0xc6141da5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 14081000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 14111000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x05d53a91               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 14141000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x83d1f642               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 14151000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 14161000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 14171000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 14171000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 14171000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 14191000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 14201000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 14201000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 14221000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 1)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 14221000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 5 clocks, TIMEOUT 3 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 14231000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 14241000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 14271000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 0)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 14271000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 5 clocks, TIMEOUT 3 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 14271000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 14281000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 14311000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 14311000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 14321000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 5 clocks, TIMEOUT 3 + 1  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 14341000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000001 ACTUAL=0x00000002 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 14351000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 14361000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 14371000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 14371000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 5 clocks, TIMEOUT 3 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 14371000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 14391000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 14401000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 14421000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 1)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 14421000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 5 clocks, TIMEOUT 3 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 14431000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 14441000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 14471000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 0)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 14471000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 5 clocks, TIMEOUT 3 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 14471000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 14481000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 14511000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 14521000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 5 clocks, TIMEOUT 3 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 14551000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000003               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 14551000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 14561000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 14571000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 14571000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 5 clocks, TIMEOUT 3 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 14591000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 14601000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 14611000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x3a2eda70      (KICK, wrong key)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 14621000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 1)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 14621000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 5 clocks, TIMEOUT 3 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 14631000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 14641000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 14641000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 14671000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 0)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 14671000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 14671000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x70ab3ca5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(160) @ 14671000: uvm_test_top.env.sb [sb] KICK in the same clock as the expiry: the kick wins
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 14701000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000004               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 14711000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 14721000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 4)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 14731000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 14731000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 14731000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x45270ed0               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 14761000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x72f253f4               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 14791000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0xba4d6a9d               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 14821000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x64cf2c18 (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 14841000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 14851000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 4)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 14861000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 14861000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 14891000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 14901000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 4)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 14921000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 14921000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 6 clocks, TIMEOUT 4 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 14941000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 14951000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 4)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 14971000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0xc28ab4cc               (stored)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 14981000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 1)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 14981000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 6 clocks, TIMEOUT 4 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 15001000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 15031000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x00000004 ACTUAL=0x00000004 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 15061000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x8280eea5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 15131000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x10372662               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 15181000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000005               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 15211000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 15291000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x713b94c4               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 15321000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x0c5d0aa0      (KICK, wrong key)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 15351000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000001 ACTUAL=0x00000005 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 15381000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 15411000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 15441000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 15501000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x315c3b9a      (KICK, wrong key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 15531000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x70ea1d26               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 15561000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x8ac29cf2               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 15591000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x3da67da5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 15691000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0xa09a7d85               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 15731000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0xeaaae9a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 15791000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 15801000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 5)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 15811000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 4)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 15811000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 15831000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 15851000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 15861000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 5)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 15861000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000005               (stored)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 15881000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 3)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 15881000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 7 clocks, TIMEOUT 5 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 15891000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 15911000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 15921000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 5)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 15921000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000005 ACTUAL=0x00000002 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 15951000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 15951000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 7 clocks, TIMEOUT 5 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 15951000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 15971000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 15981000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 5)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 15981000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 16011000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0xea294c12 (read only, no effect)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 16021000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 1)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 16021000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 7 clocks, TIMEOUT 5 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 16031000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 16041000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 5)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 16041000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0xf23bc84c               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 16071000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 16101000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 16131000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000004 ACTUAL=0x00000003 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 16221000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0xd52d9353  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 16251000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x7b18b3d7               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 16281000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0xaf7494d9               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 16311000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x1f44aea5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 16351000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0xff17dc8b               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 16421000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 16451000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000004 ACTUAL=0x00000003 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 16481000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0xcbbc30dc               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 16511000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 16541000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 16571000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 16721000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0xec200c31               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 16831000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000004               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 16961000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0xf6eb60ee      (KICK, wrong key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 17131000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0xee448d62               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 17201000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 17311000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0xa5e8a7aa               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 17341000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x54259550               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 17371000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0xba3f4e78      (KICK, wrong key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 17401000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0xda2cfc39  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 17431000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000001               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 17461000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000001               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 17491000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 17521000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0xd0459130               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 17631000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x05739688      (KICK, wrong key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 17661000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000005               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 17691000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000002 ACTUAL=0x00000002 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 17721000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 17751000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x9bca3696               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 17781000: uvm_test_top.env.sb [sb] READ  offset=0x18: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 17811000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0xf8cd880f               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 17981000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 18011000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x49181d4a      (KICK, wrong key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 18051000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000009               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 18081000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000002               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 18111000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 18271000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000007               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 18301000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 18331000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x0000000a               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 18461000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x05155db3               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 18491000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x00bd1bad      (KICK, wrong key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 18521000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x1d2caae6               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 18611000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0xc5791ea5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 18641000: uvm_test_top.env.sb [sb] READ  offset=0x18: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 18671000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000004 ACTUAL=0x00000003 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 18711000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0xc5f22623 (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 18741000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 18771000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000002               (stored)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 18881000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000004 ACTUAL=0x00000003 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 18911000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x6d2d2746               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 18941000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 18971000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000007               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 19001000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x989a7ca9               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 19031000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x6f785e34               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 19061000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 19121000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0xfba96441               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 19151000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000002 ACTUAL=0x00000002 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 19181000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x07f201ba               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 19201000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 19211000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 7)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 19221000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 6)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 19221000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 19281000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 19291000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 7)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 19301000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 19311000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 5)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 19311000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 9 clocks, TIMEOUT 7 + 1  MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(120) @ 19331000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000003 ACTUAL=0x00000006 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 19361000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 19371000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 7)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 19401000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 4)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 19401000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 9 clocks, TIMEOUT 7 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 19401000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000004               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 19431000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x448ece55               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 19441000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 19451000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 4)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 19491000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 0)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 19491000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 9 clocks, TIMEOUT 7 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 19491000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 19501000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 4)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 19541000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 19551000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 6 clocks, TIMEOUT 4 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 19571000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x4ab4ada5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 19601000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0xde29a1a5      (KICK, right key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 19631000: uvm_test_top.env.sb [sb] READ  offset=0x18: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 19651000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 19661000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 4)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 19671000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 3)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 19671000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 19701000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 19711000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 4)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 19731000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 2)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 19731000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 6 clocks, TIMEOUT 4 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 19741000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x6e29c319      (KICK, wrong key)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 19751000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 19761000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 4)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 19771000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 19791000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 1)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(92) @ 19791000: uvm_test_top.env.sb [sb] WDT RESET pulse
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 19801000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 19811000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 4)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(117) @ 19831000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000003 ACTUAL=0x00000003 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 19851000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 0 ACTUAL 1 (COUNT 0)
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(89) @ 19851000: uvm_test_top.env.sb [sb] WDT RESET pulse: measured period 6 clocks, TIMEOUT 4 + 1  MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(156) @ 19851000: uvm_test_top.env.sb [sb] WATCHDOG expired: FIRED set, wdt_reset next clock, counter reloaded
+# UVM_ERROR D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(59) @ 19861000: uvm_test_top.env.sb [sb] wdt_reset: EXPECTED 1 ACTUAL 0 (COUNT 4)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 19861000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0xcfcefbce               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 19891000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x338411ce               (stored)
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(139) @ 19921000: uvm_test_top.env.sb [sb] WRITE offset=0x1c data=0x2b35addf  (unmapped, no effect)
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 20081000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO D:/CE435/ip-verification/watchdog/tb/chk/wd_sb.sv(186) @ 20081000: uvm_test_top.env.sb [sb] summary: reads=153 read_matched=111 read_mismatched=42 writes=249 unmapped_accesses=43 pin_errors=280 expirations=170 good_kicks=70 bad_kicks=35 kick_vs_expiry_collisions=18 period_measure_ok=0 period_measure_bad=68 cg_access=100.0% cg_events=100.0% cg_kick=100.0%
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  617
+# UVM_WARNING :    0
+# UVM_ERROR :  390
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [sb]  1003
+# ** Note: $finish    : C:/questasim64_10.2c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 20081 ns  Iteration: 55  Instance: /top

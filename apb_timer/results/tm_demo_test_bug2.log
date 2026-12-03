@@ -1,0 +1,755 @@
+Reading C:/questasim64_10.2c/tcl/vsim/pref.tcl 
+
+# 10.2c
+
+# vsim +UVM_TESTNAME=tm_demo_test -coverage -do cov.do -c -sv_seed random vopt_top 
+# //  Questa Sim-64
+# //  Version 10.2c Unknown Platform Jul 19 2013
+# //
+# //  Copyright 1991-2013 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.tm_cfg_pkg(fast)
+# Loading work.tm_tlm_pkg(fast)
+# Loading work.tm_seq_pkg(fast)
+# Loading work.tm_chk_pkg(fast)
+# Loading work.tm_agent_pkg(fast)
+# Loading work.tm_env_pkg(fast)
+# Loading work.tm_test_pkg(fast)
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.clk_rst_if(fast)
+# Loading work.tmr_if(fast)
+# Loading work.apb_timer(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading C:/questasim64_10.2c/uvm-1.1d\win64\uvm_dpi.dll
+# ** Warning: (vsim-8634) Code was not compiled with coverage options.
+# 
+# Sv_Seed = 137963030
+# do cov.do 
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.2
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(217) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test tm_demo_test...
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 151000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 181000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 211000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 241000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 271000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 301000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 331000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0xffffffff               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 361000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x0000ffff ACTUAL=0x0000ffff MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 391000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0xfffffff0               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 421000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 451000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000000               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 481000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0xffffffff               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 511000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x0000ffff ACTUAL=0x0000ffff MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 541000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0xffffffff               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 571000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x0000ffff ACTUAL=0x0000ffff MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 601000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0xffffffff (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 631000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 661000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000000               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 691000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000001               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 721000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x00000000               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 751000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000006               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 781000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000003               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 811000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000004 ACTUAL=0x00000004 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 851000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 851000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(87) @ 861000: uvm_test_top.env.sb [sb] IRQ 1 (EXPIRED=1 IRQ_EN=1)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 891000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000003 ACTUAL=0x00000003 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 921000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 931000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000006 ACTUAL=0x00000006 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 971000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000002 ACTUAL=0x00000002 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 991000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 1011000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000005 ACTUAL=0x00000005 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 1051000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 1061000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 1091000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000004 ACTUAL=0x00000004 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 1131000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 1131000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 1171000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000003 ACTUAL=0x00000003 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 1201000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 1211000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000006 ACTUAL=0x00000006 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 1251000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000002 ACTUAL=0x00000002 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 1271000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 1291000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 1321000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000001               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(87) @ 1331000: uvm_test_top.env.sb [sb] IRQ 0 (EXPIRED=1 IRQ_EN=0)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 1341000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 1411000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 1451000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 1481000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000003               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 1481000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(87) @ 1491000: uvm_test_top.env.sb [sb] IRQ 1 (EXPIRED=1 IRQ_EN=1)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 1511000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x00000000               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 1541000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 1551000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 1571000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x00000001               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 1581000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 1591000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 1601000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(113) @ 1601000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000000 ACTUAL=0x00000001 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 1611000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 1621000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 1621000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 1631000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000000               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(87) @ 1641000: uvm_test_top.env.sb [sb] IRQ 0 (EXPIRED=1 IRQ_EN=0)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 1701000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000005 ACTUAL=0x00000005 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 1731000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000003               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(87) @ 1741000: uvm_test_top.env.sb [sb] IRQ 1 (EXPIRED=1 IRQ_EN=1)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 1761000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000004 ACTUAL=0x00000004 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 1801000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 1821000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000005 ACTUAL=0x00000005 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 1851000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000000               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(87) @ 1861000: uvm_test_top.env.sb [sb] IRQ 0 (EXPIRED=1 IRQ_EN=0)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 1881000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x00000001               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 1911000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000004               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 1941000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x0000000b               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 1951000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(87) @ 1951000: uvm_test_top.env.sb [sb] IRQ 1 (EXPIRED=0 IRQ_EN=1)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 1961000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 1971000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 1981000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 1991000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 1991000: uvm_test_top.env.sb [sb] TIMER expired (        one-shot)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 2091000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x0000000a ACTUAL=0x0000000a MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 2121000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 2151000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 2181000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x00000001               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 2191000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 2201000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 2211000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(113) @ 2211000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000000 ACTUAL=0x00000001 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 2221000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 2231000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 2241000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 2241000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000000               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(87) @ 2251000: uvm_test_top.env.sb [sb] IRQ 0 (EXPIRED=0 IRQ_EN=0)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 2271000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000003               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 2301000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000003               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 2311000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(87) @ 2311000: uvm_test_top.env.sb [sb] IRQ 1 (EXPIRED=0 IRQ_EN=1)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 2321000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 2331000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 2331000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x00000001               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 2341000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 2341000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 2361000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 2381000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 2401000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x00000001               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 2411000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 2421000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 2421000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 2431000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 2461000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 2481000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x00000001               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 2491000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 2501000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 2501000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 2511000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 2541000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 2571000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x00000001               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 2581000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 2581000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 2601000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 2621000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 2661000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 2671000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x00000001               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 2681000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 2691000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 2701000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(113) @ 2701000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000000 ACTUAL=0x00000001 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 2701000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 2741000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 2781000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x00000001               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 2781000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 2811000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 2821000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 2861000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 2901000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x00000001               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 2901000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 2931000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 2941000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 2981000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 3021000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 3031000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x00000001               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 3041000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 3051000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 3061000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(113) @ 3061000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000000 ACTUAL=0x00000001 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 3061000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 3091000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000000               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(87) @ 3101000: uvm_test_top.env.sb [sb] IRQ 0 (EXPIRED=1 IRQ_EN=0)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 3121000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x00000001               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 3151000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x0000000a               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 3181000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x00000000               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 3211000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000004               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 3581000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000000               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 3631000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x0000000a               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 3661000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x00000003               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 3691000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000004               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(133) @ 3831000: uvm_test_top.env.sb [sb] PWM measured high time 3 clocks, DUTY register 3, period 10  MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(133) @ 3931000: uvm_test_top.env.sb [sb] PWM measured high time 3 clocks, DUTY register 3, period 10  MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(133) @ 4031000: uvm_test_top.env.sb [sb] PWM measured high time 3 clocks, DUTY register 3, period 10  MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 4061000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000000               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 4111000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x0000000a               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 4141000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x0000000a               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 4171000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000004               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 4541000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000000               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 4591000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x0000000a               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 4621000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x0000000f               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 4651000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000004               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 5021000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000000               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 5071000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000001               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 5101000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x00000001               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 5131000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000004               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 5231000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000000               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 5281000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000007               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 5311000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x00000004               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 5341000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000004               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(133) @ 5461000: uvm_test_top.env.sb [sb] PWM measured high time 4 clocks, DUTY register 4, period 7  MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(133) @ 5531000: uvm_test_top.env.sb [sb] PWM measured high time 4 clocks, DUTY register 4, period 7  MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(133) @ 5601000: uvm_test_top.env.sb [sb] PWM measured high time 4 clocks, DUTY register 4, period 7  MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 5621000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000000               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 5671000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000002               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 5701000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x00000001               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 5731000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000004               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(133) @ 5771000: uvm_test_top.env.sb [sb] PWM measured high time 1 clocks, DUTY register 1, period 2  MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(133) @ 5791000: uvm_test_top.env.sb [sb] PWM measured high time 1 clocks, DUTY register 1, period 2  MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(133) @ 5811000: uvm_test_top.env.sb [sb] PWM measured high time 1 clocks, DUTY register 1, period 2  MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(133) @ 5831000: uvm_test_top.env.sb [sb] PWM measured high time 1 clocks, DUTY register 1, period 2  MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(133) @ 5851000: uvm_test_top.env.sb [sb] PWM measured high time 1 clocks, DUTY register 1, period 2  MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 5861000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000000               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 5911000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000008               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 5941000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x00000002               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 5971000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000004               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(133) @ 6081000: uvm_test_top.env.sb [sb] PWM measured high time 2 clocks, DUTY register 2, period 8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(133) @ 6161000: uvm_test_top.env.sb [sb] PWM measured high time 2 clocks, DUTY register 2, period 8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 6201000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x00000005               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(133) @ 6351000: uvm_test_top.env.sb [sb] PWM measured high time 5 clocks, DUTY register 5, period 8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(133) @ 6431000: uvm_test_top.env.sb [sb] PWM measured high time 5 clocks, DUTY register 5, period 8  MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 6431000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000005               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 6661000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000000               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 6751000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000005               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 6781000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000006               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 6811000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x00000002               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 6841000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000007               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 6851000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(87) @ 6851000: uvm_test_top.env.sb [sb] IRQ 1 (EXPIRED=0 IRQ_EN=1)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 6861000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 6871000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 6881000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 6891000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 6901000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 6901000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(133) @ 6931000: uvm_test_top.env.sb [sb] PWM measured high time 2 clocks, DUTY register 2, period 6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 6961000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(133) @ 6991000: uvm_test_top.env.sb [sb] PWM measured high time 2 clocks, DUTY register 2, period 6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 7021000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(133) @ 7051000: uvm_test_top.env.sb [sb] PWM measured high time 2 clocks, DUTY register 2, period 6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 7081000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(133) @ 7111000: uvm_test_top.env.sb [sb] PWM measured high time 2 clocks, DUTY register 2, period 6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 7141000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(133) @ 7171000: uvm_test_top.env.sb [sb] PWM measured high time 2 clocks, DUTY register 2, period 6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 7201000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(133) @ 7231000: uvm_test_top.env.sb [sb] PWM measured high time 2 clocks, DUTY register 2, period 6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 7261000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 7271000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(133) @ 7291000: uvm_test_top.env.sb [sb] PWM measured high time 2 clocks, DUTY register 2, period 6  MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 7301000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x00000001               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 7311000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 7321000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 7321000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 7331000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000000               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(87) @ 7341000: uvm_test_top.env.sb [sb] IRQ 0 (EXPIRED=1 IRQ_EN=0)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 7361000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x00000001               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 7391000: uvm_test_top.env.sb [sb] WRITE offset=0x18 data=0xffffffff  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 7421000: uvm_test_top.env.sb [sb] READ  offset=0x18: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 7451000: uvm_test_top.env.sb [sb] WRITE offset=0x1c data=0xffffffff  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 7481000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 7511000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000005 ACTUAL=0x00000005 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 7541000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 7571000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000006 ACTUAL=0x00000006 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 7601000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000002 ACTUAL=0x00000002 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 7631000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000004               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 7701000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000004 ACTUAL=0x00000004 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(113) @ 7731000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000000 ACTUAL=0x00000001 MISMATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 7901000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000004 ACTUAL=0x00000004 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 7931000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000004 ACTUAL=0x00000004 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 7961000: uvm_test_top.env.sb [sb] WRITE offset=0x18 data=0xaac10f47  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 7991000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000009               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 8041000: uvm_test_top.env.sb [sb] TIMER expired (        one-shot)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 8081000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000008               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 8111000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000002               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 8191000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x2086c0af               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 8241000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 8271000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000002               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 8301000: uvm_test_top.env.sb [sb] WRITE offset=0x1c data=0x6188f9ce  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 8331000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000005               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 8481000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0xabae052d               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 8551000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000009               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 8661000: uvm_test_top.env.sb [sb] WRITE offset=0x18 data=0xb6c6fb5e  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 8691000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x00000009               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 8721000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000003               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 8751000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000004               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 8781000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000004               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 8881000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 8911000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x0000000a               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 8941000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x0000000a               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 8951000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(87) @ 8951000: uvm_test_top.env.sb [sb] IRQ 1 (EXPIRED=0 IRQ_EN=1)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 8961000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 8971000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 8971000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000001               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 8981000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 8991000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9001000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 9001000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000002 ACTUAL=0x00000002 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9011000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9021000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9031000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9041000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9051000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9061000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 9061000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9071000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9081000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9091000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 9091000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000001               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9101000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9111000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9121000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9131000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 9131000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000001               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9141000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9151000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9161000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 9161000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x00000003               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9171000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9181000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9191000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 9191000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9201000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9211000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9221000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 9221000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000002               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9231000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9241000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9251000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 9251000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x0000000b               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9261000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9271000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9281000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 9281000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0xdfc841d8               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9291000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9301000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9311000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 9311000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0xaa2b94b2 (read only, no effect)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9321000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9331000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9341000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9351000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9361000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9371000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9381000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9391000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9401000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9411000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9421000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9431000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9441000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9451000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9461000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9471000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9481000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9491000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9501000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9511000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 9511000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x00000006               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9521000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9531000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9541000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 9541000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000003               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9551000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9561000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9571000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 9571000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000006 ACTUAL=0x00000006 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9581000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9591000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9601000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 9601000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x0000000a ACTUAL=0x0000000a MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9611000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9621000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9631000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(113) @ 9631000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000000 ACTUAL=0x00000001 MISMATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9641000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9651000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9661000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 9661000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000006               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9671000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9681000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9691000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 9691000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x00000006 ACTUAL=0x00000006 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9701000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9711000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9721000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 9721000: uvm_test_top.env.sb [sb] WRITE offset=0x18 data=0x33f1c7a8  (unmapped, no effect)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9731000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9741000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9751000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 9751000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9761000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9771000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9781000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 9781000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000009               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9791000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9801000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9811000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 9821000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 9821000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000004               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(87) @ 9831000: uvm_test_top.env.sb [sb] IRQ 0 (EXPIRED=0 IRQ_EN=0)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 9931000: uvm_test_top.env.sb [sb] WRITE offset=0x1c data=0xeef70cc8  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 9961000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x0000000b               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 9991000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x00000000               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 10041000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000004               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 10071000: uvm_test_top.env.sb [sb] WRITE offset=0x1c data=0xde92da37  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 10101000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000004 ACTUAL=0x00000004 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 10131000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000009               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 10161000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000005               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 10181000: uvm_test_top.env.sb [sb] TIMER expired (        one-shot)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 10191000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 10221000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 10271000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x00000006               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 10301000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000006               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(87) @ 10311000: uvm_test_top.env.sb [sb] IRQ 1 (EXPIRED=1 IRQ_EN=1)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 10451000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 10481000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0xef885f10               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 10711000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x0000000b               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 10741000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 10771000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000007               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 10771000: uvm_test_top.env.sb [sb] TIMER expired (        one-shot)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 10801000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x00000004               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 10911000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000004 ACTUAL=0x00000004 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 11011000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0xc4ec237d (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 11081000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x00000008               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 11111000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x0000000d               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(87) @ 11121000: uvm_test_top.env.sb [sb] IRQ 0 (EXPIRED=1 IRQ_EN=0)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 11181000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x0000000c               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 11191000: uvm_test_top.env.sb [sb] TIMER expired (        one-shot)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 11211000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x0000000a               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 11241000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 11271000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x0032f404               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 11351000: uvm_test_top.env.sb [sb] READ  offset=0x18: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 11401000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000004               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 11431000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0xf09a10f1 (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 11461000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000002               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 11511000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x0000000c ACTUAL=0x0000000c MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 11541000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000003               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(87) @ 11551000: uvm_test_top.env.sb [sb] IRQ 1 (EXPIRED=1 IRQ_EN=1)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 11571000: uvm_test_top.env.sb [sb] WRITE offset=0x1c data=0x7e8e8235  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 11571000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 11601000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 11611000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000003               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 11631000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 11641000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x93d7703f (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 11661000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 11691000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 11721000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 11741000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000004               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 11751000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 11801000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x00000003 ACTUAL=0x00000003 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 11801000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 11851000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 11851000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 11881000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x0000000c               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 11901000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 11911000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 11941000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000005               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(87) @ 11951000: uvm_test_top.env.sb [sb] IRQ 0 (EXPIRED=1 IRQ_EN=0)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 11971000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x0000000a               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 12001000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x0000000c               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 12031000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 12151000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x0000000b               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(87) @ 12161000: uvm_test_top.env.sb [sb] IRQ 1 (EXPIRED=1 IRQ_EN=1)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 12161000: uvm_test_top.env.sb [sb] TIMER expired (        one-shot)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 12321000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 12351000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0xc11baf39               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 12361000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 12371000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 12381000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 12381000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000006               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 12391000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 12401000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 12411000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 12411000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0xb13207b6               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 12421000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 12431000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 12441000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 12441000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x0000000a               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 12451000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 12461000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 12471000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 12471000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000001               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 12481000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 12491000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 12501000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 12501000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x0000000b               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 12511000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 12521000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 12531000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 12531000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x00000005               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 12541000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 12551000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 12561000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 12571000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 12581000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 12591000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 12601000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 12611000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 12621000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 12621000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 12631000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 12631000: uvm_test_top.env.sb [sb] TIMER expired (        one-shot)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 12651000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x24e711bc               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 12681000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x00000009               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 12711000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x8559b38c               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 12741000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x0000000a               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 12771000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x00000003               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 12851000: uvm_test_top.env.sb [sb] WRITE offset=0x18 data=0x3fc207b6  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 12881000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x0000000a ACTUAL=0x0000000a MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 12911000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x0000000a ACTUAL=0x0000000a MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 13071000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x0000000a ACTUAL=0x0000000a MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 13101000: uvm_test_top.env.sb [sb] WRITE offset=0x1c data=0x5d0493cd  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 13181000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000009               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(87) @ 13191000: uvm_test_top.env.sb [sb] IRQ 0 (EXPIRED=1 IRQ_EN=0)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 13211000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x0000000b               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 13241000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000007               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 13271000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x0000000c ACTUAL=0x0000000c MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 13311000: uvm_test_top.env.sb [sb] TIMER expired (        one-shot)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 13381000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x00000002               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 13411000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0xd06475ab               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 13501000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x2db30b07 (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 13531000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000009               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 13561000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0xf8ca4f57               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 13591000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000008               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 13621000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0xf1bfcbb5               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 13771000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x0000000d               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 13801000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x00000000               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 13831000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x0000000a               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 13841000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(87) @ 13841000: uvm_test_top.env.sb [sb] IRQ 1 (EXPIRED=0 IRQ_EN=1)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 13851000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 13861000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 13861000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000007 ACTUAL=0x00000007 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 13871000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 13881000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 13891000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 13891000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000000               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(87) @ 13901000: uvm_test_top.env.sb [sb] IRQ 0 (EXPIRED=0 IRQ_EN=0)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 13981000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000003 ACTUAL=0x00000003 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 14011000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0xdbddaffd               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 14041000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000009               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 14071000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000007 ACTUAL=0x00000007 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 14101000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0xd0221b11               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 14141000: uvm_test_top.env.sb [sb] TIMER expired (        one-shot)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 14171000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000009 ACTUAL=0x00000009 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 14201000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000001               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 14231000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000009               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 14261000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x0000000b               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 14351000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x00000006               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 14381000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x00000008 ACTUAL=0x00000008 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 14411000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x0000000b               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(87) @ 14421000: uvm_test_top.env.sb [sb] IRQ 1 (EXPIRED=1 IRQ_EN=1)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 14441000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000007               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 14471000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000008               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 14501000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000006               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 14531000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000003               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 14621000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000003 ACTUAL=0x00000003 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 14651000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x9eeab4e9               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14661000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14671000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14681000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14691000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14701000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14711000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14721000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14731000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14741000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14751000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14761000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 14761000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x0000000b ACTUAL=0x0000000b MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14771000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14781000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14791000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 14791000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x0000000b ACTUAL=0x0000000b MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14801000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14811000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14821000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14831000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14841000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14851000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14861000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14871000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 14871000: uvm_test_top.env.sb [sb] READ  offset=0x18: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14881000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14891000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14901000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 14901000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000003               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14911000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14921000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14931000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14941000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14951000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14961000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14971000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 14971000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000003 ACTUAL=0x00000003 MATCHED
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14981000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 14991000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 15001000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 15001000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000005               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 15011000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 15021000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 15031000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 15031000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000007               (stored)
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 15041000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 15051000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 15061000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 15071000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 15081000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_ERROR D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(60) @ 15091000: uvm_test_top.env.sb [sb] irq: EXPECTED 0 ACTUAL 1
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 15091000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 15151000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 15211000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 15221000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000005               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 15271000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 15331000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 15351000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000005 ACTUAL=0x00000005 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 15381000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000006               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 15491000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000008               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 15581000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x0000000d               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(87) @ 15591000: uvm_test_top.env.sb [sb] IRQ 0 (EXPIRED=1 IRQ_EN=0)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 15611000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000007               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 15641000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x0000000b               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 15641000: uvm_test_top.env.sb [sb] TIMER expired (        one-shot)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(87) @ 15651000: uvm_test_top.env.sb [sb] IRQ 1 (EXPIRED=1 IRQ_EN=1)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 15651000: uvm_test_top.env.sb [sb] TIMER expired (        one-shot)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 15671000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 15701000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x00000006 ACTUAL=0x00000006 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 15731000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0x0b7218bb (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 15761000: uvm_test_top.env.sb [sb] WRITE offset=0x08 data=0xca37100b (read only, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 15791000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x0000000e               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 15901000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000008               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 15931000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000007               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 15961000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000009               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(87) @ 15971000: uvm_test_top.env.sb [sb] IRQ 0 (EXPIRED=1 IRQ_EN=0)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 15991000: uvm_test_top.env.sb [sb] TIMER expired (        one-shot)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 16001000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x00000009               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 16031000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000005               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 16061000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x00000009               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 16091000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 16121000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000004               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 16151000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x6e36a53e               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 16181000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 16211000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x00000009               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 16241000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 16291000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000009               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 16321000: uvm_test_top.env.sb [sb] READ  offset=0x00: EXPECTED=0x00000005 ACTUAL=0x00000005 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 16351000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000005               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 16351000: uvm_test_top.env.sb [sb] TIMER expired (        one-shot)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 16451000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000005               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 16481000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x00000003               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 16511000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000009               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 16511000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 16541000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x00000008               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 16571000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000003               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 16571000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 16621000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x00000007               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 16631000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 16671000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 16711000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 16751000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(133) @ 16761000: uvm_test_top.env.sb [sb] PWM measured high time 7 clocks, DUTY register 7, period 9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 16791000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 16821000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000006               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 16831000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(133) @ 16851000: uvm_test_top.env.sb [sb] PWM measured high time 7 clocks, DUTY register 7, period 9  MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 16891000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000001               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 16901000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 16971000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 16971000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 17041000: uvm_test_top.env.sb [sb] WRITE offset=0x0c data=0x32873e6c               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 17041000: uvm_test_top.env.sb [sb] TIMER expired (periodic, reload)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 17071000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 17101000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x0000000d               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(174) @ 17111000: uvm_test_top.env.sb [sb] TIMER expired (        one-shot)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 17131000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000003               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 17161000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x0000000b               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 17191000: uvm_test_top.env.sb [sb] READ  offset=0x18: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 17241000: uvm_test_top.env.sb [sb] READ  offset=0x18: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 17271000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000006               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 17331000: uvm_test_top.env.sb [sb] READ  offset=0x14: EXPECTED=0x0000000b ACTUAL=0x0000000b MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 17361000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x0000000e               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(87) @ 17371000: uvm_test_top.env.sb [sb] IRQ 1 (EXPIRED=1 IRQ_EN=1)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 17391000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000004               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 17501000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000006               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 17671000: uvm_test_top.env.sb [sb] READ  offset=0x08: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 17701000: uvm_test_top.env.sb [sb] READ  offset=0x04: EXPECTED=0x0000000e ACTUAL=0x0000000e MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 17731000: uvm_test_top.env.sb [sb] READ  offset=0x1c: EXPECTED=0x00000000 ACTUAL=0x00000000 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 17761000: uvm_test_top.env.sb [sb] WRITE offset=0x18 data=0x6f59f2bd  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 17791000: uvm_test_top.env.sb [sb] WRITE offset=0x1c data=0xe62002a2  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 17821000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000001               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 17881000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x00000007               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 17971000: uvm_test_top.env.sb [sb] READ  offset=0x10: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 18001000: uvm_test_top.env.sb [sb] WRITE offset=0x18 data=0x5d09536d  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 18031000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000002               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 18061000: uvm_test_top.env.sb [sb] WRITE offset=0x10 data=0x00000004               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 18091000: uvm_test_top.env.sb [sb] WRITE offset=0x1c data=0x6052ac35  (unmapped, no effect)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 18121000: uvm_test_top.env.sb [sb] WRITE offset=0x00 data=0x0000000c               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 18151000: uvm_test_top.env.sb [sb] WRITE offset=0x14 data=0x0000000a               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 18231000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000008               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(87) @ 18241000: uvm_test_top.env.sb [sb] IRQ 0 (EXPIRED=1 IRQ_EN=0)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(156) @ 18261000: uvm_test_top.env.sb [sb] WRITE offset=0x04 data=0x00000008               (stored)
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(110) @ 18291000: uvm_test_top.env.sb [sb] READ  offset=0x0c: EXPECTED=0x00000001 ACTUAL=0x00000001 MATCHED
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1268) @ 18451000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO D:/CE435/ip-verification/apb_timer/tb/chk/tm_sb.sv(202) @ 18451000: uvm_test_top.env.sb [sb] summary: reads=108 read_matched=102 read_mismatched=6 writes=234 unmapped_accesses=28 pin_errors=205 expirations=81 clear_vs_expiry_collisions=2 pwm_measure_ok=43 pwm_measure_bad=0 cg_access=100.0% cg_state=100.0% cg_duty=100.0% cg_expire=100.0%
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  474
+# UVM_WARNING :    0
+# UVM_ERROR :  211
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [sb]   681
+# ** Note: $finish    : C:/questasim64_10.2c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 18451 ns  Iteration: 55  Instance: /top
