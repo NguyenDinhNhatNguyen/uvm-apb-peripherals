@@ -23,6 +23,7 @@ UVM testbenches for small open-source IP blocks. Every testbench checks data wit
 | [barrel_shifter](barrel_shifter) | 32 bit barrel shifter (shift, arithmetic shift, rotate), own RTL, reference function, two bug-injection runs | Done |
 | [lfsr](lfsr) | 16 bit LFSR with tap mask and seed load, own RTL, reference model, period check, two bug-injection runs | Done |
 | [divider](divider) | 16 bit unsigned divider (16 clocks, divide by zero flag), own RTL, reference by / and %, two bug-injection runs | Done |
+| [multiplier](multiplier) | 16 x 16 signed multiplier (3 pipeline stages), own RTL, reference product, two bug-injection runs | Done |
 
 ## Tools
 
