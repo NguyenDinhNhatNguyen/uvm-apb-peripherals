@@ -26,6 +26,7 @@ UVM testbenches for small open-source IP blocks. Every testbench checks data wit
 | [multiplier](multiplier) | 16 x 16 signed multiplier (3 pipeline stages), own RTL, reference product, two bug-injection runs | Done |
 | [debouncer](debouncer) | Input debouncer (8 clocks, 2 flop sync, edge pulses), own RTL, one clock reference model, two bug-injection runs | Done |
 | [clk_div](clk_div) | Clock divider (ratio 2 to 255, 50 percent duty for odd ratios), own RTL, model and period measurement, two bug-injection runs | Done |
+| [apb_intc](apb_intc) | APB interrupt controller (8 sources, level or edge, mask, clear, fixed priority), own RTL, register model, two bug-injection runs | Done |
 
 ## Tools
 

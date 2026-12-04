@@ -29,6 +29,7 @@ divider|dv_demo_test||1 2
 multiplier|mu_demo_test||1 2
 debouncer|db_demo_test||1 2
 clk_div|cd_demo_test||1 2
+apb_intc|ir_demo_test||1 2
 "
 
 WANT="$*"
