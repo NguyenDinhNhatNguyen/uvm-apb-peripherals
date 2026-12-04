@@ -32,6 +32,7 @@ UVM testbenches for small open-source IP blocks. Every testbench checks data wit
 | [axil_regfile](axil_regfile) | AXI4-Lite slave register file (3 RW registers, read-only ID, byte strobes, SLVERR), own RTL, five-channel master model, two bug-injection runs | Done |
 | [apb2wb](apb2wb) | APB to Wishbone classic bridge (wait states, 16 clock timeout, PSLVERR), own RTL, Wishbone slave model with planned delays, two bug-injection runs | Done |
 | [ecc_secded](ecc_secded) | SECDED extended Hamming encoder and decoder (32 data bits, 39 bit codeword), own RTL, reference model, every single and double bit error, two bug-injection runs | Done |
+| [apb_pwm](apb_pwm) | APB PWM controller (4 channels, shared period, duty and polarity, shadowed registers), own RTL, cycle accurate model, two bug-injection runs | Done |
 
 ## Tools
 

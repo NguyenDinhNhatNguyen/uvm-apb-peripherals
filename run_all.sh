@@ -35,6 +35,7 @@ uart_fifo|uf_demo_test||1 2
 axil_regfile|ax_demo_test||1 2
 apb2wb|br_demo_test||1 2
 ecc_secded|ec_demo_test||1 2
+apb_pwm|pw_demo_test||1 2
 "
 
 WANT="$*"
