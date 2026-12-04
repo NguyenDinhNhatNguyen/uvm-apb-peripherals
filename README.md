@@ -22,6 +22,7 @@ UVM testbenches for small open-source IP blocks. Every testbench checks data wit
 | [i2c_master](i2c_master) | OpenCores I2C master, Wishbone side, open-drain bus with a slave model (NACK, repeated START, clock stretching), bus decoder, SVA, two bug-injection runs | Done |
 | [barrel_shifter](barrel_shifter) | 32 bit barrel shifter (shift, arithmetic shift, rotate), own RTL, reference function, two bug-injection runs | Done |
 | [lfsr](lfsr) | 16 bit LFSR with tap mask and seed load, own RTL, reference model, period check, two bug-injection runs | Done |
+| [divider](divider) | 16 bit unsigned divider (16 clocks, divide by zero flag), own RTL, reference by / and %, two bug-injection runs | Done |
 
 ## Tools
 
