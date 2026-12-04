@@ -23,6 +23,7 @@ apb_timer|tm_demo_test||1 2
 watchdog|wd_demo_test||1 2
 async_fifo|af_demo_test|+WR_PERIOD=10 +RD_PERIOD=25|1 2
 i2c_master|ic_demo_test||1 2
+barrel_shifter|bs_demo_test||1 2
 "
 
 WANT="$*"

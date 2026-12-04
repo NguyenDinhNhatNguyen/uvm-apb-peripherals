@@ -20,6 +20,7 @@ UVM testbenches for small open-source IP blocks. Every testbench checks data wit
 | [watchdog](watchdog) | APB watchdog with a key, own RTL, cycle accurate model and expiry period measurement, two bug-injection runs | Done |
 | [async_fifo](async_fifo) | Asynchronous FIFO with two independent clocks, own RTL, four clock configurations, two bug-injection runs | Done |
 | [i2c_master](i2c_master) | OpenCores I2C master, Wishbone side, open-drain bus with a slave model (NACK, repeated START, clock stretching), bus decoder, SVA, two bug-injection runs | Done |
+| [barrel_shifter](barrel_shifter) | 32 bit barrel shifter (shift, arithmetic shift, rotate), own RTL, reference function, two bug-injection runs | Done |
 
 ## Tools
 
