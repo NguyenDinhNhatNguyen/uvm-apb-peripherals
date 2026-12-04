@@ -34,6 +34,7 @@ UVM testbenches for small open-source IP blocks. Every testbench checks data wit
 | [ecc_secded](ecc_secded) | SECDED extended Hamming encoder and decoder (32 data bits, 39 bit codeword), own RTL, reference model, every single and double bit error, two bug-injection runs | Done |
 | [apb_pwm](apb_pwm) | APB PWM controller (4 channels, shared period, duty and polarity, shadowed registers), own RTL, cycle accurate model, two bug-injection runs | Done |
 | [cdc_handshake](cdc_handshake) | Clock domain crossing handshake (toggle req/ack, two flop synchronizers, 32 bit word), own RTL, two clocks with changing ratios, event scoreboard, two bug-injection runs | Done |
+| [ahb2apb](ahb2apb) | AHB-Lite to APB bridge (single 32 bit transfers, APB wait states, two cycle ERROR response), own RTL, AHB master and APB slave models, cycle accurate model, two bug-injection runs | Done |
 
 ## Tools
 
