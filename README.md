@@ -24,6 +24,7 @@ UVM testbenches for small open-source IP blocks. Every testbench checks data wit
 | [lfsr](lfsr) | 16 bit LFSR with tap mask and seed load, own RTL, reference model, period check, two bug-injection runs | Done |
 | [divider](divider) | 16 bit unsigned divider (16 clocks, divide by zero flag), own RTL, reference by / and %, two bug-injection runs | Done |
 | [multiplier](multiplier) | 16 x 16 signed multiplier (3 pipeline stages), own RTL, reference product, two bug-injection runs | Done |
+| [debouncer](debouncer) | Input debouncer (8 clocks, 2 flop sync, edge pulses), own RTL, one clock reference model, two bug-injection runs | Done |
 
 ## Tools
 

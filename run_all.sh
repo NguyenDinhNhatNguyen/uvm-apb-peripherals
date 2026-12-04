@@ -27,6 +27,7 @@ barrel_shifter|bs_demo_test||1 2
 lfsr|lf_demo_test||1 2
 divider|dv_demo_test||1 2
 multiplier|mu_demo_test||1 2
+debouncer|db_demo_test||1 2
 "
 
 WANT="$*"
