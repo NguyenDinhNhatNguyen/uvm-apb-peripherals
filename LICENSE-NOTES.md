@@ -33,6 +33,7 @@ This repository holds UVM testbenches. Each IP folder has a `dut/` folder with t
 | `apb2wb` | `apb2wb.sv` written for this repository | MIT, see the `LICENSE` file | Specification in `apb2wb/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
 | `ecc_secded` | `ecc_secded.sv` written for this repository | MIT, see the `LICENSE` file | Specification in `ecc_secded/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
 | `apb_pwm` | `apb_pwm.sv` written for this repository | MIT, see the `LICENSE` file | Specification in `apb_pwm/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
+| `cdc_handshake` | `cdc_handshake.sv` written for this repository | MIT, see the `LICENSE` file | Specification in `cdc_handshake/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
 
 Files written for this repository (RTL of the later IPs) are marked in their own README.
 
