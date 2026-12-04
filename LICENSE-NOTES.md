@@ -21,6 +21,7 @@ This repository holds UVM testbenches. Each IP folder has a `dut/` folder with t
 | `async_fifo` | `async_fifo.sv` written for this repository | MIT, see the `LICENSE` file | Specification in `async_fifo/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
 | `i2c_master` | OpenCores I2C master by Richard Herveille: `i2c_master_top.v`, `i2c_master_byte_ctrl.v`, `i2c_master_bit_ctrl.v`, `i2c_master_defines.v`, from `https://github.com/freecores/i2c` commit `7a1ae54a00bd63303086d9c7ff6fb4d26bf9f7f7` | Header of each file: "may be used and distributed without restriction provided that this copyright statement is not removed from the file and that any derivative work contains the original copyright notice and the associated disclaimer" | Used unchanged, headers kept. `dut/timescale.v` was written for this repository (one line). `dut/bugs/` holds two copies with one deliberate bug each, headers kept. Specification derived from the RTL in `i2c_master/docs/spec.md` |
 | `barrel_shifter` | `barrel_shifter.sv` written for this repository | MIT, see the `LICENSE` file | Specification in `barrel_shifter/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
+| `lfsr` | `lfsr.sv` written for this repository | MIT, see the `LICENSE` file | Specification in `lfsr/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
 
 Files written for this repository (RTL of the later IPs) are marked in their own README.
 
