@@ -19,6 +19,7 @@ This repository holds UVM testbenches. Each IP folder has a `dut/` folder with t
 | `apb_timer` | `apb_timer.sv` written for this repository | MIT, see the `LICENSE` file | Specification in `apb_timer/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
 | `watchdog` | `apb_wdt.sv` written for this repository | MIT, see the `LICENSE` file | Specification in `watchdog/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
 | `async_fifo` | `async_fifo.sv` written for this repository | MIT, see the `LICENSE` file | Specification in `async_fifo/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
+| `i2c_master` | OpenCores I2C master by Richard Herveille: `i2c_master_top.v`, `i2c_master_byte_ctrl.v`, `i2c_master_bit_ctrl.v`, `i2c_master_defines.v`, from `https://github.com/freecores/i2c` commit `7a1ae54a00bd63303086d9c7ff6fb4d26bf9f7f7` | Header of each file: "may be used and distributed without restriction provided that this copyright statement is not removed from the file and that any derivative work contains the original copyright notice and the associated disclaimer" | Used unchanged, headers kept. `dut/timescale.v` was written for this repository (one line). `dut/bugs/` holds two copies with one deliberate bug each, headers kept. Specification derived from the RTL in `i2c_master/docs/spec.md` |
 
 Files written for this repository (RTL of the later IPs) are marked in their own README.
 
@@ -26,7 +27,7 @@ Files written for this repository (RTL of the later IPs) are marked in their own
 
 The testbench code was written by the repository owner, with the folder layout (`tlm`, `cfg`, `agt`, `chk`, `env`, `tst`), the `Makefile` and `env.sh` style taken from a university course skeleton (CE435). The contact details of the course instructor were removed from the headers.
 
-The testbench code, the RTL written for this repository and the documentation are under the MIT license in the `LICENSE` file at the root. The MIT license of the root does not replace the licenses of the third-party DUTs above: `uart_rx/dut` and `uart_tx/dut` stay MIT (Chandra prakash) and `spi_master/dut` stays LGPL v2.1 or later. The `Makefile`, `env.sh` and `*_pkg.svh` files follow a course skeleton, so the repository owner should confirm with the course that publishing them under MIT is allowed.
+The testbench code, the RTL written for this repository and the documentation are under the MIT license in the `LICENSE` file at the root. The MIT license of the root does not replace the licenses of the third-party DUTs above: `uart_rx/dut` and `uart_tx/dut` stay MIT (Chandra prakash), `spi_master/dut` stays LGPL v2.1 or later and `i2c_master/dut` keeps the OpenCores notice of Richard Herveille. The `Makefile`, `env.sh` and `*_pkg.svh` files follow a course skeleton, so the repository owner should confirm with the course that publishing them under MIT is allowed.
 
 ## Before publishing
 
