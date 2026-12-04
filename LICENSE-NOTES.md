@@ -25,6 +25,7 @@ This repository holds UVM testbenches. Each IP folder has a `dut/` folder with t
 | `divider` | `divider.sv` written for this repository | MIT, see the `LICENSE` file | Specification in `divider/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
 | `multiplier` | `multiplier.sv` written for this repository | MIT, see the `LICENSE` file | Specification in `multiplier/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
 | `debouncer` | `debouncer.sv` written for this repository | MIT, see the `LICENSE` file | Specification in `debouncer/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
+| `clk_div` | `clk_div.sv` written for this repository | MIT, see the `LICENSE` file | Specification in `clk_div/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
 
 Files written for this repository (RTL of the later IPs) are marked in their own README.
 
