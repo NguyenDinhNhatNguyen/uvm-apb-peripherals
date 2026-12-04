@@ -31,6 +31,7 @@ This repository holds UVM testbenches. Each IP folder has a `dut/` folder with t
 | `uart_fifo` | `uart_fifo.sv` written for this repository | MIT, see the `LICENSE` file | Specification in `uart_fifo/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
 | `axil_regfile` | `axil_regfile.sv` written for this repository | MIT, see the `LICENSE` file | Specification in `axil_regfile/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
 | `apb2wb` | `apb2wb.sv` written for this repository | MIT, see the `LICENSE` file | Specification in `apb2wb/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
+| `ecc_secded` | `ecc_secded.sv` written for this repository | MIT, see the `LICENSE` file | Specification in `ecc_secded/docs/spec.md`. `dut/bugs/` holds two copies with one deliberate bug each |
 
 Files written for this repository (RTL of the later IPs) are marked in their own README.
 
