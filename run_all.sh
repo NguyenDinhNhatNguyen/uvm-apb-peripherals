@@ -32,6 +32,7 @@ clk_div|cd_demo_test||1 2
 apb_intc|ir_demo_test||1 2
 spi_slave|ss_demo_test||1 2
 uart_fifo|uf_demo_test||1 2
+axil_regfile|ax_demo_test||1 2
 "
 
 WANT="$*"

@@ -29,6 +29,7 @@ UVM testbenches for small open-source IP blocks. Every testbench checks data wit
 | [apb_intc](apb_intc) | APB interrupt controller (8 sources, level or edge, mask, clear, fixed priority), own RTL, register model, two bug-injection runs | Done |
 | [spi_slave](spi_slave) | SPI slave (modes 0 to 3, multi byte frames, tri-state miso), own RTL, SPI master model with independent bus decoder, two bug-injection runs | Done |
 | [uart_fifo](uart_fifo) | UART 8N1 with 16 byte transmit and receive FIFOs and sticky overflow and framing flags, own RTL, cycle accurate model, two bug-injection runs | Done |
+| [axil_regfile](axil_regfile) | AXI4-Lite slave register file (3 RW registers, read-only ID, byte strobes, SLVERR), own RTL, five-channel master model, two bug-injection runs | Done |
 
 ## Tools
 
