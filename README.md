@@ -1,6 +1,6 @@
 # uvm-apb-peripherals
 
-UVM testbenches for APB peripherals with configuration registers: GPIO, interrupt controller, PWM, timer and watchdog.
+UVM testbenches for APB peripherals with configuration registers: GPIO, interrupt controller, PWM, timer, watchdog and UART.
 
 Part of [UVM-IP-Verification](https://github.com/NguyenDinhNhatNguyen/UVM-IP-Verification), split by topic. Same testbench style, scripts and license as the rest of the set.
 
@@ -15,10 +15,11 @@ UVM testbenches for small open-source IP blocks. Every testbench checks data wit
 | [watchdog](watchdog) | APB watchdog with a key, own RTL, cycle accurate model and expiry period measurement, two bug-injection runs | Done |
 | [apb_intc](apb_intc) | APB interrupt controller (8 sources, level or edge, mask, clear, fixed priority), own RTL, register model, two bug-injection runs | Done |
 | [apb_pwm](apb_pwm) | APB PWM controller (4 channels, shared period, duty and polarity, shadowed registers), own RTL, cycle accurate model, two bug-injection runs | Done |
+| [apb_uart](apb_uart) | APB UART (8-deep FIFOs, 5 to 8 bits, parity, 1 or 2 stop bits, error flags, interrupt), own RTL, testbench built from the uvm-vip APB and UART agents with a uvm_reg model, two bug-injection runs | Done |
 
 ## Tools
 
-Tested with Questa 10.2c (local, UVM 1.1d): all IPs, with `./run_all.sh` giving 87 of 87 lines OK in the original repository before the split. Not rerun after the split. Questa 2021.2 was used for UART and SPI only. Not tested with other simulators.
+Tested with Questa 10.2c (local, UVM 1.1d): all 6 IPs, `./run_all.sh` ALL OK on 2026-12-17 (7 normal runs PASS, 12 bug runs CAUGHT, table in [UVM-IP-Verification/results](https://github.com/NguyenDinhNhatNguyen/UVM-IP-Verification/tree/main/results)). Questa 2021.2 was used for UART and SPI only. Not tested with other simulators.
 
 ## Run
 

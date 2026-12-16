@@ -17,6 +17,7 @@ apb_timer|tm_demo_test||1 2
 watchdog|wd_demo_test||1 2
 apb_intc|ir_demo_test||1 2
 apb_pwm|pw_demo_test||1 2
+apb_uart|ua_demo_test,ua_rand_test||1 2
 "
 
 WANT="$*"
