@@ -4,26 +4,26 @@ The rules P1 to P6 are in [spec.md](spec.md). One test, `pw_demo_test`, runs a d
 
 ## Checks
 
-| Check | Where | Rules |
-|---|---|---|
-| `pwm` equals the model at every clock (period, duty, polarity, enable, shadowing) | scoreboard, `CLOCK` lines | P2 to P6 |
-| `PRDATA` of every read equals the register model | scoreboard | P1, P2 |
-| `PREADY` and `PSLVERR` | scoreboard, SVA `A_PREADY_ACCESS`, `A_SLVERR_UNMAPPED`, `A_NO_SLVERR_MAPPED` | P1 |
-| No X on `pwm` after the reset | SVA `A_PWM_KNOWN` | P2 |
+| Check | Where | Rules | Priority | Status | Remark |
+|---|---|---|---|---|---|
+| `pwm` equals the model at every clock (period, duty, polarity, enable, shadowing) | scoreboard, `CLOCK` lines | P2 to P6 | P0 | Done | PASS in regression 2026-12-16 |
+| `PRDATA` of every read equals the register model | scoreboard | P1, P2 | P0 | Done | PASS in regression 2026-12-16 |
+| `PREADY` and `PSLVERR` | scoreboard, SVA `A_PREADY_ACCESS`, `A_SLVERR_UNMAPPED`, `A_NO_SLVERR_MAPPED` | P1 | P0 | Done | PASS in regression 2026-12-16 |
+| No X on `pwm` after the reset | SVA `A_PWM_KNOWN` | P2 | P0 | Done | PASS in regression 2026-12-16 |
 
 ## Directed scenarios
 
-| Id | Scenario | Rules |
-|---|---|---|
-| P1 | Reset values: read the six registers | P2 |
-| P2 | Write and read back every register | P1 |
-| P3 | Enable with period 7 and duties 0, 1, 3, 7, 8 and 20 on the four channels, several cycles | P4 |
-| P4 | Each polarity bit, alone and together, while enabled and disabled | P3, P4, P6 |
-| P5 | Change the duty and the period in the middle of a cycle: the new value is used from the next cycle | P5 |
-| P6 | Disable in the middle of a cycle, change registers, enable again | P3, P6 |
-| P7 | Period 0 and period 1 | P4 |
-| P8 | Unmapped offsets 6 and 7, write and read | P1 |
-| P9 | Random writes, reads and waits with small periods | all |
+| Id | Scenario | Rules | Priority | Status | Remark |
+|---|---|---|---|---|---|
+| P1 | Reset values: read the six registers | P2 | P0 | Done | PASS in regression 2026-12-16 |
+| P2 | Write and read back every register | P1 | P0 | Done | PASS in regression 2026-12-16 |
+| P3 | Enable with period 7 and duties 0, 1, 3, 7, 8 and 20 on the four channels, several cycles | P4 | P0 | Done | PASS in regression 2026-12-16 |
+| P4 | Each polarity bit, alone and together, while enabled and disabled | P3, P4, P6 | P0 | Done | PASS in regression 2026-12-16 |
+| P5 | Change the duty and the period in the middle of a cycle: the new value is used from the next cycle | P5 | P0 | Done | PASS in regression 2026-12-16 |
+| P6 | Disable in the middle of a cycle, change registers, enable again | P3, P6 | P0 | Done | PASS in regression 2026-12-16 |
+| P7 | Period 0 and period 1 | P4 | P0 | Done | PASS in regression 2026-12-16 |
+| P8 | Unmapped offsets 6 and 7, write and read | P1 | P0 | Done | PASS in regression 2026-12-16 |
+| P9 | Random writes, reads and waits with small periods | all | P0 | Done | PASS in regression 2026-12-16 |
 
 ## Coverage
 
@@ -42,3 +42,7 @@ The rules P1 to P6 are in [spec.md](spec.md). One test, `pw_demo_test`, runs a d
 ## Pass criteria
 
 Normal run: `UVM_ERROR` 0, simulator errors (assertion failures) 0, coverage 100 percent. Bug runs: `UVM_ERROR` above 0.
+
+Priority: P0 must, P1 should, P2 could (reset, data path and protocol rules P0, random mix P1, extra measurements P2).
+
+Totals: 13 Done, 0 In progress, 0 Not started.

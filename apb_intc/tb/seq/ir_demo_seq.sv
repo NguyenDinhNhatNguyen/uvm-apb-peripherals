@@ -24,11 +24,24 @@ class ir_demo_seq extends uvm_sequence #(ir_tlm);
   task idle(int unsigned n);                                            op(OP_WAIT, 0, 0, n);           endtask
   task src(bit [7:0] v);                                                op(OP_SRC, 0, 0, 0, 0, v);      endtask
 
+  int unsigned cp_n, cp_err;
+
+  // [CHECKPOINT] line for the phase that just ended: PASS when no UVM_ERROR was reported during it.
+  // The scoreboard can report an error a few clocks after the stimulus, so it may land in the next phase.
+  function void cp_log(string what);
+    uvm_report_server rs = uvm_report_server::get_server();
+    int unsigned      e  = rs.get_severity_count(UVM_ERROR);
+    cp_n++;
+    `uvm_info("CHECKPOINT", $sformatf("%0d. %s ... %s", cp_n, what, e == cp_err ? "PASS" : "FAIL"), UVM_NONE)
+    cp_err = e;
+  endfunction
+
   task body;
     idle(3);
     // I1: reset values
     for (int r = 0; r < 6; r++) rd(r);
 
+    cp_log("I1: reset values");
     // I2: registers store 8 bits, read only and write only registers, unmapped offsets
     wr(MASK, 32'hFFFFFF5A);  rd(MASK);
     wr(EDGE, 32'hFFFFFFA5);  rd(EDGE);
@@ -39,6 +52,7 @@ class ir_demo_seq extends uvm_sequence #(ir_tlm);
     wr(6, 32'h1234); rd(6); wr(7, 32'h1); rd(7);
     rd(MASK); rd(EDGE);
 
+    cp_log("I2: registers store 8 bits, read only and write only registers, unmapped offsets");
     // I3: level sources
     wr(MASK, 32'hFF);
     src(8'h01); rd(RAW); rd(PEND); rd(ID); src(8'h00); rd(RAW); rd(ID);
@@ -46,6 +60,7 @@ class ir_demo_seq extends uvm_sequence #(ir_tlm);
     wr(MASK, 32'h00); src(8'hFF); rd(RAW); rd(PEND); rd(ID); idle(2);      // masked: raw high, no irq
     wr(MASK, 32'h0F); rd(PEND); rd(ID); wr(MASK, 32'hF0); rd(PEND); rd(ID); src(8'h00);
 
+    cp_log("I3: level sources");
     // I4: edge sources, latch and clear
     wr(MASK, 32'hFF); wr(EDGE, 32'hFF);
     src(8'h04); src(8'h00); idle(1); rd(RAW); rd(PEND); rd(ID);           // a one clock pulse is latched
@@ -61,17 +76,20 @@ class ir_demo_seq extends uvm_sequence #(ir_tlm);
     wr(MASK, 32'h00); src(8'h20); src(8'h00); rd(RAW); rd(PEND); wr(MASK, 32'h20); rd(PEND); rd(ID); wr(CLEAR, 32'h20); rd(RAW);   // masked event stays latched
     wr(MASK, 32'hFF);
 
+    cp_log("I4: edge sources, latch and clear");
     // I5: priority, one source and pairs of sources
     wr(EDGE, 32'h00);
     for (int i = 0; i < 8; i++) begin src(8'h1 << i); rd(ID); end
     for (int i = 0; i < 8; i++) for (int j = i + 1; j < 8; j++) begin src((8'h1 << i) | (8'h1 << j)); rd(ID); end
     src(8'h00); rd(ID);
 
+    cp_log("I5: priority, one source and pairs of sources");
     // I6: mixed level and edge sources
     wr(EDGE, 32'h0F); wr(MASK, 32'hFF);
     src(8'hA5); rd(RAW); rd(PEND); rd(ID); src(8'h5A); rd(RAW); rd(PEND); rd(ID); src(8'h00); rd(RAW); rd(ID);
     wr(CLEAR, 32'hFF); rd(RAW); rd(ID);
 
+    cp_log("I6: mixed level and edge sources");
     // I7: random operations
     repeat (num_rand) begin
       int unsigned r = $urandom_range(99);
@@ -87,6 +105,7 @@ class ir_demo_seq extends uvm_sequence #(ir_tlm);
       else             idle($urandom_range(1, 3));
     end
     idle(5);
+    cp_log("I7: random operations");
   endtask
 
 endclass

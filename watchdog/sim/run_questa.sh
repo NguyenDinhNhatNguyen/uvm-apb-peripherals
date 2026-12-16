@@ -24,7 +24,8 @@ v "+incdir+$T/tst" "$T/tst/wd_test_pkg.svh"
 v -sv "$T/env/top.sv"
 grep -q "^\*\* Error" compile.log && { echo "COMPILE FAILED, see compile.log"; exit 1; }
 vopt +acc top -o vopt_top > /dev/null 2>&1
-vsim -c -coverage -sv_seed "${SEED:-random}" vopt_top -do cov.do "+UVM_TESTNAME=$TEST" "$@" 2>&1 | tee run.log
+DO="cov.do"; [ "${WAVE:-0}" = 1 ] && DO="wave.do"   # WAVE=1 logs all signals to vsim.wlf
+vsim -c -coverage -sv_seed "${SEED:-random}" vopt_top -do "$DO" "+UVM_TESTNAME=$TEST" "$@" 2>&1 | tee run.log
 echo "---- summary ($TEST)"
 grep -E "summary|cg_access=|cg_events=|UVM_(WARNING|ERROR|FATAL) :" run.log | sed 's|.*\] ||'
 echo "simulator errors (assertion failures): $(grep -c "^# \*\* Error" run.log)"

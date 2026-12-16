@@ -23,6 +23,18 @@ class tm_demo_seq extends uvm_sequence #(tm_tlm);
   task rd(bit [2:0] off);                 op(OP_RD, off);           endtask
   task idle(int unsigned n);              op(OP_WAIT, 0, 0, n);     endtask
 
+  int unsigned cp_n, cp_err;
+
+  // [CHECKPOINT] line for the phase that just ended: PASS when no UVM_ERROR was reported during it.
+  // The scoreboard can report an error a few clocks after the stimulus, so it may land in the next phase.
+  function void cp_log(string what);
+    uvm_report_server rs = uvm_report_server::get_server();
+    int unsigned      e  = rs.get_severity_count(UVM_ERROR);
+    cp_n++;
+    `uvm_info("CHECKPOINT", $sformatf("%0d. %s ... %s", cp_n, what, e == cp_err ? "PASS" : "FAIL"), UVM_NONE)
+    cp_err = e;
+  endfunction
+
   task body;
     bit [31:0] per[7] = '{10, 10, 10, 10, 1, 7, 2};
     bit [31:0] dut[7] = '{0, 3, 10, 15, 1, 4, 1};
@@ -31,6 +43,7 @@ class tm_demo_seq extends uvm_sequence #(tm_tlm);
     // W1: reset values
     for (int r = 0; r < 6; r++) rd(r);
 
+    cp_log("W1: reset values");
     // W2: registers store the low bits, COUNT is read only
     wr(LOAD, 32'hFFFFFFFF);   rd(LOAD);
     wr(CTRL, 32'hFFFFFFF0);   rd(CTRL);                  // upper bits 1, EN = 0
@@ -40,24 +53,29 @@ class tm_demo_seq extends uvm_sequence #(tm_tlm);
     wr(COUNT, 32'hFFFFFFFF);  rd(COUNT);                 // no effect
     wr(LOAD, 32'h0); wr(PERIOD, 32'h1); wr(DUTY, 32'h0);
 
+    cp_log("W2: registers store the low bits, COUNT is read only");
     // W3: periodic timer, COUNT read at many times
     wr(LOAD, 6);
     wr(CTRL, EN | IRQ_EN);
     repeat (12) begin rd(COUNT); idle(1); end
     rd(STATUS);
+    cp_log("W3: periodic timer, COUNT read at many times");
     // W8: irq follows EXPIRED & IRQ_EN
     wr(CTRL, EN);                                         // IRQ_EN off, EXPIRED stays
     idle(10); rd(STATUS);
     wr(CTRL, EN | IRQ_EN);
+    cp_log("W8: irq follows EXPIRED & IRQ_EN");
     // W6: write 0 does nothing, write 1 clears
     wr(STATUS, 32'h0);  rd(STATUS);
     wr(STATUS, 32'h1);  rd(STATUS);
+    cp_log("W6: write 0 does nothing, write 1 clears");
     // W5: disable stops the counter, enable loads it again
     wr(CTRL, 32'h0);
     idle(4); rd(COUNT);
     wr(CTRL, EN | IRQ_EN); rd(COUNT); idle(3); rd(COUNT);
     wr(CTRL, 32'h0); wr(STATUS, 32'h1);
 
+    cp_log("W5: disable stops the counter, enable loads it again");
     // W4: one-shot
     wr(LOAD, 4);
     wr(CTRL, EN | IRQ_EN | ONESHOT);
@@ -65,6 +83,7 @@ class tm_demo_seq extends uvm_sequence #(tm_tlm);
     wr(STATUS, 32'h1); rd(STATUS);
     wr(CTRL, 32'h0);
 
+    cp_log("W4: one-shot");
     // W7: a clear in the same clock as a new expiry (LOAD 3, clear writes at 8 offsets from the expiry)
     wr(LOAD, 3);
     wr(CTRL, EN | IRQ_EN);
@@ -75,6 +94,7 @@ class tm_demo_seq extends uvm_sequence #(tm_tlm);
     end
     wr(CTRL, 32'h0); wr(STATUS, 32'h1);
 
+    cp_log("W7: a clear in the same clock as a new expiry (LOAD 3, clear writes at 8 offsets from the expiry)");
     // W9, W10: PWM configurations
     foreach (per[i]) begin
       wr(PERIOD, per[i]); wr(DUTY, dut[i]);
@@ -94,10 +114,12 @@ class tm_demo_seq extends uvm_sequence #(tm_tlm);
     idle(40); rd(STATUS); wr(STATUS, 32'h1);
     wr(CTRL, 32'h0); wr(STATUS, 32'h1);
 
+    cp_log("W9, W10: PWM configurations");
     // W11: unmapped offsets
     for (int o = 6; o < 8; o++) begin wr(o, 32'hFFFFFFFF); rd(o); end
     rd(LOAD); rd(CTRL); rd(PERIOD); rd(DUTY);             // unchanged by the unmapped writes
 
+    cp_log("W11: unmapped offsets");
     // W12: random operations with small values
     repeat (num_rand) begin
       int unsigned k = $urandom_range(99);
@@ -112,6 +134,7 @@ class tm_demo_seq extends uvm_sequence #(tm_tlm);
       else              idle($urandom_range(1, 8));
     end
     idle(6);
+    cp_log("W12: random operations with small values");
   endtask
 
 endclass

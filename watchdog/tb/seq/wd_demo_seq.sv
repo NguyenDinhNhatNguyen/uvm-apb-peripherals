@@ -23,6 +23,18 @@ class wd_demo_seq extends uvm_sequence #(wd_tlm);
   task rd(bit [2:0] off);                 op(OP_RD, off);           endtask
   task idle(int unsigned n);              op(OP_WAIT, 0, 0, n);     endtask
 
+  int unsigned cp_n, cp_err;
+
+  // [CHECKPOINT] line for the phase that just ended: PASS when no UVM_ERROR was reported during it.
+  // The scoreboard can report an error a few clocks after the stimulus, so it may land in the next phase.
+  function void cp_log(string what);
+    uvm_report_server rs = uvm_report_server::get_server();
+    int unsigned      e  = rs.get_severity_count(UVM_ERROR);
+    cp_n++;
+    `uvm_info("CHECKPOINT", $sformatf("%0d. %s ... %s", cp_n, what, e == cp_err ? "PASS" : "FAIL"), UVM_NONE)
+    cp_err = e;
+  endfunction
+
   task body;
     bit [31:0] keys[6] = '{32'h00, 32'hA4, 32'h5A, 32'hFF, 32'h12345600, 32'hFFFFFFA4};
 
@@ -94,6 +106,7 @@ class wd_demo_seq extends uvm_sequence #(wd_tlm);
       else              idle($urandom_range(1, 8));
     end
     idle(6);
+    cp_log("whole sequence");
   endtask
 
 endclass
