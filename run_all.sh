@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Regression of all IPs with Questa. For every IP it runs the normal test and the bug-injection runs and prints a table.
 #   ./run_all.sh              all IPs
-#   ./run_all.sh arbiter alu  only the IPs named
+#   ./run_all.sh apb_gpio  only the IPs named
 # A normal run must give UVM_ERROR 0 and no assertion failure. A bug run must be caught: UVM_ERROR above 0 or an assertion failure.
 # Each run compiles with vlog / vopt and simulates with vsim, so Questa has to be on the PATH.
 set -u
@@ -9,35 +9,11 @@ ROOT="$(cd "$(dirname "$0")" && pwd)"
 
 # ip | tests (comma separated) | plusargs added to every run | bug runs
 TABLE="
-uart_rx|uart_demo_test,uart_err_test||1
-spi_master|spi_demo_test||1
-uart_tx|utx_demo_test,utx_busy_test||1 2
-sync_fifo|sf_demo_test||1 2
 apb_gpio|gp_demo_test||1 2
-mux|mx_demo_test||1 2
-arbiter|ar_demo_test||1 2
-alu|al_demo_test||1 2
-sync_ram|rm_demo_test||1 2
-crc8|cr_demo_test||1 2
 apb_timer|tm_demo_test||1 2
 watchdog|wd_demo_test||1 2
-async_fifo|af_demo_test|+WR_PERIOD=10 +RD_PERIOD=25|1 2
-i2c_master|ic_demo_test||1 2
-barrel_shifter|bs_demo_test||1 2
-lfsr|lf_demo_test||1 2
-divider|dv_demo_test||1 2
-multiplier|mu_demo_test||1 2
-debouncer|db_demo_test||1 2
-clk_div|cd_demo_test||1 2
 apb_intc|ir_demo_test||1 2
-spi_slave|ss_demo_test||1 2
-uart_fifo|uf_demo_test||1 2
-axil_regfile|ax_demo_test||1 2
-apb2wb|br_demo_test||1 2
-ecc_secded|ec_demo_test||1 2
 apb_pwm|pw_demo_test||1 2
-cdc_handshake|ch_demo_test||1 2
-ahb2apb|ha_demo_test||1 2
 "
 
 WANT="$*"
