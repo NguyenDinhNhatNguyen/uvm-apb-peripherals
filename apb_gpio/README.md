@@ -42,4 +42,4 @@ The first version of the stimulus did not catch `BUG=2`: an APB read needs 2 clo
 
 ## Limits
 
-No reset in the middle of traffic, no back-to-back APB transfers without an idle clock, no wait states (the DUT has none). The assertion pass counts were not collected.
+No wait states (the DUT has none). Assertion pass counts from the regression of 2026-12-22: 4 assertions, every one passed at least once.

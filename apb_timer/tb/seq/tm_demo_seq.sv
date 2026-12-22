@@ -23,6 +23,14 @@ class tm_demo_seq extends uvm_sequence #(tm_tlm);
   task rd(bit [2:0] off);                 op(OP_RD, off);           endtask
   task idle(int unsigned n);              op(OP_WAIT, 0, 0, n);     endtask
 
+  // APB transfers with no idle clock in between, the first one follows the last access
+  task b2b(tm_op_e o, bit [2:0] off, bit [31:0] d = 0);
+    tm_tlm req = tm_tlm::type_id::create("req");
+    start_item(req);
+    req.op = o; req.off = off; req.data = d; req.b2b = 1;
+    finish_item(req);
+  endtask
+
   int unsigned cp_n, cp_err;
 
   // [CHECKPOINT] line for the phase that just ended: PASS when no UVM_ERROR was reported during it.
@@ -135,6 +143,26 @@ class tm_demo_seq extends uvm_sequence #(tm_tlm);
     end
     idle(6);
     cp_log("W12: random operations with small values");
+    // W13: LOAD 0, the timer expires in every clock (T4, T5: the period is LOAD + 1)
+    wr(CTRL, 32'h0); wr(STATUS, 32'h1); wr(LOAD, 0);
+    wr(CTRL, EN | IRQ_EN); idle(3); rd(COUNT); rd(STATUS); wr(STATUS, 32'h1); rd(STATUS);
+    wr(CTRL, 32'h0); wr(STATUS, 32'h1);
+    wr(CTRL, EN | IRQ_EN | ONESHOT); idle(3); rd(CTRL); rd(STATUS);
+    wr(CTRL, 32'h0); wr(STATUS, 32'h1); rd(STATUS);
+    cp_log("W13: LOAD 0, periodic and one-shot");
+    // W14: back-to-back APB transfers, also while the timer runs
+    wr(LOAD, 3);
+    b2b(OP_WR, PERIOD, 6); b2b(OP_WR, DUTY, 2); b2b(OP_WR, CTRL, EN | IRQ_EN | PWM_EN);
+    b2b(OP_RD, LOAD); b2b(OP_RD, PERIOD); b2b(OP_RD, DUTY); b2b(OP_RD, CTRL);
+    repeat (10) begin b2b(OP_RD, COUNT); b2b(OP_WR, STATUS, 1); b2b(OP_RD, STATUS); end
+    cp_log("W14: back-to-back APB transfers, also while the timer runs");
+    // O1: reset while the timer and the PWM run, then the same configuration again
+    for (int k = 0; k < 2; k++) begin
+      wr(CTRL, 32'h0); wr(LOAD, 6); wr(PERIOD, 5); wr(DUTY, 2); wr(CTRL, EN | IRQ_EN | PWM_EN); idle(15); rd(STATUS);
+      if (k == 0) begin op(OP_RESET); for (int r = 0; r < 6; r++) rd(r); idle(10); end
+    end
+    wr(CTRL, 32'h0); wr(STATUS, 32'h1); idle(4);
+    cp_log("O1: reset while the timer and the PWM run, then the same configuration again");
   endtask
 
 endclass

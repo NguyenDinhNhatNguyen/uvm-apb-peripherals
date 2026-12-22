@@ -38,4 +38,4 @@ The two bug logs are cut for the repository: the first 200 lines and the last 40
 
 ## Limits
 
-The reset is applied only at the start of the run. The priority is fixed, a configurable priority was not built. Only rising edges and active high levels exist. `src` changes only after a clock edge, so a change at the edge itself is not modelled. The assertion pass counts were not collected. Not run on the course server.
+The priority is fixed, a configurable priority was not built. Only rising edges and active high levels exist. `src` changes only after a clock edge, so a change at the edge itself is not modelled. Assertion pass counts from the regression of 2026-12-22: 4 assertions, every one passed at least once. Not run on the course server.

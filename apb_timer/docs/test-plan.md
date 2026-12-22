@@ -16,6 +16,8 @@ Rule IDs refer to [spec.md](spec.md).
 | W10 | T8 | PWM changes on the fly and stops | change `DUTY`, `PERIOD`, clear `PWM_EN` while running | `tm_sb` | none | P0 | Done | PASS in regression 2026-12-16 |
 | W11 | T10 | Unmapped offsets, `PREADY` | offsets 0x18, 0x1C | `tm_sb`, SVA `A_SLVERR_UNMAPPED`, `A_NO_SLVERR_MAPPED`, `A_PREADY_ACCESS` | `cx_reg_op` unmapped | P0 | Done | PASS in regression 2026-12-16 |
 | W12 | all | Random mix of reads, writes and waits with small values | random | all | all | P1 | Done | PASS in regression 2026-12-16 |
+| W13 | T4 | `LOAD` 0 in periodic and one-shot mode | `LOAD = 0`, `EN = 1`, both modes | `tm_sb` | none | P1 | Done | PASS in regression 2026-12-22 |
+| W14 | T10 | Back-to-back APB transfers, also while the timer runs | writes and reads with `idle = 0` | `tm_sb`, SVA `A_PREADY_ACCESS` | none | P1 | Done | PASS in regression 2026-12-22 |
 
 The measured widths of W9: while the configuration does not change between two edges of `pwm_out`, the high time must be `DUTY` (when `DUTY < PERIOD`) and the distance between two rising edges must be `PERIOD`.
 
@@ -30,8 +32,8 @@ Bug injection:
 
 | ID | Item | Note | Priority | Status | Remark |
 |---|---|---|---|---|---|
-| O1 | Reset in the middle of an operation, then normal operation again | not covered by `apb_timer` tests yet | P1 | Not started | |
+| O1 | Reset in the middle of an operation, then normal operation again | step "O1: reset while the timer and the PWM run, then the same configuration again" of `tm_demo_test` | P1 | Done | PASS in regression 2026-12-22. Mutant check: `count` without reset is caught in this step. |
 
 Priority: P0 must, P1 should, P2 could (reset, data path and protocol rules P0, random mix P1, extra measurements P2).
 
-Totals: 12 Done, 0 In progress, 1 Not started.
+Totals: 15 Done, 0 In progress, 0 Not started.

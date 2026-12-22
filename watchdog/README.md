@@ -36,4 +36,4 @@ A run passes when `UVM_ERROR` is 0 and the line `simulator errors (assertion fai
 
 ## Limits
 
-`TIMEOUT = 0` is not used. No back-to-back APB transfers without an idle clock. The assertion pass counts were not collected.
+`TIMEOUT = 0` is not used, the spec does not define it. Assertion pass counts from the regression of 2026-12-22: 5 assertions, every one passed at least once.

@@ -22,7 +22,7 @@ class apb_monitor extends uvm_monitor;
     forever begin
       @(posedge vif.PCLK);
       if (vif.PRESETn !== 1'b1) begin waits = 0; done_last = 0; continue; end
-      if (vif.PSEL === 1'b1 && vif.PENABLE === 1'b0) b2b = done_last;
+      if (vif.PSEL === 1'b1 && vif.PENABLE === 1'b0) begin b2b = done_last; waits = 0; end
       done_last = 0;
       if (vif.PSEL === 1'b1 && vif.PENABLE === 1'b1) begin
         if (vif.PREADY === 1'b1) begin

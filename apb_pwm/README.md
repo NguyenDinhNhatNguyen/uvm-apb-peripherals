@@ -38,4 +38,4 @@ The two bug logs are cut for the repository: the first 200 lines and the last 40
 
 ## Limits
 
-The reset is applied only at the start of the run. The period and duty are tested with small values (up to about 20 clocks), the 16 bit range is not swept. There is no dead time and no phase shift between channels. The assertion pass counts were not collected. Not run on the course server.
+The period and duty are tested with small values (up to about 20 clocks), the 16 bit range is not swept. There is no dead time and no phase shift between channels. Assertion pass counts from the regression of 2026-12-22: 4 assertions, every one passed at least once. Not run on the course server.

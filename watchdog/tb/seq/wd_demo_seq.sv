@@ -23,6 +23,14 @@ class wd_demo_seq extends uvm_sequence #(wd_tlm);
   task rd(bit [2:0] off);                 op(OP_RD, off);           endtask
   task idle(int unsigned n);              op(OP_WAIT, 0, 0, n);     endtask
 
+  // APB transfers with no idle clock in between, the first one follows the last access
+  task b2b(wd_op_e o, bit [2:0] off, bit [31:0] d = 0);
+    wd_tlm req = wd_tlm::type_id::create("req");
+    start_item(req);
+    req.op = o; req.off = off; req.data = d; req.b2b = 1;
+    finish_item(req);
+  endtask
+
   int unsigned cp_n, cp_err;
 
   // [CHECKPOINT] line for the phase that just ended: PASS when no UVM_ERROR was reported during it.
@@ -107,6 +115,21 @@ class wd_demo_seq extends uvm_sequence #(wd_tlm);
     end
     idle(6);
     cp_log("whole sequence");
+    // D-11: back-to-back APB transfers, kicks with no idle clock in between
+    wr(CTRL, 32'h0); wr(STATUS, 32'h3);
+    wr(TIMEOUT, 5);
+    b2b(OP_WR, CTRL, 32'h1); b2b(OP_RD, TIMEOUT); b2b(OP_RD, CTRL);
+    repeat (8) begin b2b(OP_WR, KICK, GOOD); b2b(OP_RD, COUNT); end
+    b2b(OP_WR, KICK, 32'h00); b2b(OP_RD, STATUS); b2b(OP_WR, STATUS, 32'h3); b2b(OP_RD, STATUS);
+    wr(CTRL, 32'h0); idle(2);
+    cp_log("D-11: back-to-back APB transfers");
+    // O1: reset while the watchdog runs with both flags set, then the same configuration again
+    for (int k = 0; k < 2; k++) begin
+      wr(CTRL, 32'h0); wr(TIMEOUT, 6); wr(CTRL, 32'h1); wr(KICK, 32'h00); idle(12); rd(STATUS);
+      if (k == 0) begin op(OP_RESET); for (int r = 0; r < 5; r++) rd(r); idle(12); end
+    end
+    wr(CTRL, 32'h0); wr(STATUS, 32'h3); idle(4);
+    cp_log("O1: reset while the watchdog runs with both flags set, then the same configuration again");
   endtask
 
 endclass

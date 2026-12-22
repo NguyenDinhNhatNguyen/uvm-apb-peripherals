@@ -24,6 +24,7 @@ The rules P1 to P6 are in [spec.md](spec.md). One test, `pw_demo_test`, runs a d
 | P7 | Period 0 and period 1 | P4 | P0 | Done | PASS in regression 2026-12-16 |
 | P8 | Unmapped offsets 6 and 7, write and read | P1 | P0 | Done | PASS in regression 2026-12-16 |
 | P9 | Random writes, reads and waits with small periods | all | P0 | Done | PASS in regression 2026-12-16 |
+| O1 | O1: reset in the middle of a PWM cycle, then the same configuration again | P2 | P1 | Done | PASS in regression 2026-12-22. Mutant check: `per_s` without reset is caught in this step. `cnt` without reset is an equivalent mutant: it is reloaded before it is used. |
 
 ## Coverage
 
@@ -45,4 +46,4 @@ Normal run: `UVM_ERROR` 0, simulator errors (assertion failures) 0, coverage 100
 
 Priority: P0 must, P1 should, P2 could (reset, data path and protocol rules P0, random mix P1, extra measurements P2).
 
-Totals: 13 Done, 0 In progress, 0 Not started.
+Totals: 14 Done, 0 In progress, 0 Not started.

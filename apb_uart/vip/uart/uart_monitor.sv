@@ -26,6 +26,7 @@ class uart_monitor extends uvm_monitor;
       repeat (cpb / 2 - 1) @(posedge vif.clk);
       if (vif.line !== 1'b0) continue;   // glitch, not a start bit
       t = uart_item::type_id::create("t");
+      void'(t.begin_tr());               // begin time: middle of the start bit
       t.data = 0; t.data_bits = nb; t.parity = par; t.stop_bits = sb;
       for (int i = 0; i < nb; i++) begin
         repeat (cpb) @(posedge vif.clk);

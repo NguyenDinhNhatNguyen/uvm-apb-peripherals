@@ -21,16 +21,18 @@ module top;
     rst_n <= 1;
   end
 
-  apb_if  apb0 (.PCLK(clk), .PRESETn(rst_n));
+  wire prst_n = rst_n && !ua0.rst_req;
+
+  apb_if  apb0 (.PCLK(clk), .PRESETn(prst_n));
   uart_if tx_if (.clk(clk));
   uart_if rx_if (.clk(clk));
-  ua_if   ua0 (.clk(clk), .rst_n(rst_n));
+  ua_if   ua0 (.clk(clk), .rst_n(prst_n));
 
   assign tx_if.line = ua0.tx;
 
   apb_uart dut0 (
     .PCLK    (clk),
-    .PRESETn (rst_n),
+    .PRESETn (prst_n),
     .PADDR   (apb0.PADDR[4:0]),
     .PSEL    (apb0.PSEL),
     .PENABLE (apb0.PENABLE),

@@ -106,6 +106,14 @@ class ir_demo_seq extends uvm_sequence #(ir_tlm);
     end
     idle(5);
     cp_log("I7: random operations");
+    // O1: reset with a latched edge and an active level source, then normal operation
+    src(8'h00); wr(MASK, 32'hFF); wr(EDGE, 32'h0F); wr(CLEAR, 32'hFF);
+    src(8'h04); src(8'h80); idle(2); rd(RAW); rd(PEND); rd(ID);
+    op(OP_RESET);
+    for (int r = 0; r < 6; r++) rd(r);
+    src(8'h00); wr(MASK, 32'hFF); wr(EDGE, 32'hFF); rd(RAW); rd(PEND); rd(ID);   // the latched edge of source 2 is gone
+    wr(CLEAR, 32'hFF); src(8'h10); rd(RAW); rd(PEND); rd(ID); src(8'h00); idle(3);
+    cp_log("O1: reset with a latched edge and an active level source, then normal operation");
   endtask
 
 endclass

@@ -27,6 +27,7 @@ class ua_sb extends uvm_scoreboard;
   bit [7:0]    tx_q[$];        // bytes written, waiting for their frame on tx
   int unsigned tx_held;        // bytes in the TX FIFO while tx_en is 0
   bit [7:0]    rx_q[$];        // RX FIFO
+  realtime     rst_time;       // start of the last reset
   int unsigned n_apb, n_tx, n_rx, n_err;
 
   function new(string name, uvm_component parent);
@@ -41,6 +42,16 @@ class ua_sb extends uvm_scoreboard;
     if (!uvm_config_db #(virtual ua_if)::get(this, "", "UA_VIF", vif))
       `uvm_fatal(get_name(), "no UA_VIF")
   endfunction
+
+  // R2: a reset sets the registers, empties the FIFOs and ends both frames
+  task run_phase(uvm_phase phase);
+    forever begin
+      @(negedge vif.rst_n);
+      ctrl = 7'h0C; baud = 16'h0010; ier = 0; sticky = 0; tx_held = 0;
+      tx_q.delete(); rx_q.delete();
+      rst_time = $realtime;
+    end
+  endtask
 
   function void error(string msg);
     n_err++;
@@ -99,6 +110,7 @@ class ua_sb extends uvm_scoreboard;
 
   function void write_tx(uart_item t);
     bit [7:0] e, m;
+    if (t.get_begin_time() < rst_time) return;   // cut by a reset
     n_tx++;
     if (!tx_q.size()) begin
       error($sformatf("frame on tx with no byte written: %s", t.convert2string()));

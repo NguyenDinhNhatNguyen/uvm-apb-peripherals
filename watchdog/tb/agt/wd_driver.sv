@@ -29,17 +29,23 @@ class wd_driver extends uvm_driver #(wd_tlm);
       n_op++;
       `uvm_info(get_name(), $sformatf("STIMULUS op #%0d: %s", n_op, req.convert2string()), UVM_HIGH)
       case (req.op)
-        OP_WR:   apb(1, req.off, req.data);
-        OP_RD:   apb(0, req.off, 0);
+        OP_WR:   apb(1, req.off, req.data, req.b2b);
+        OP_RD:   apb(0, req.off, 0, req.b2b);
         OP_WAIT: repeat (req.wait_n) @(posedge vif.clk);
+        OP_RESET: begin   // the pins keep their values during the reset
+          @(negedge vif.clk);
+          clk_rst_vif.rst = 1;
+          repeat (2) @(negedge vif.clk);
+          clk_rst_vif.rst = 0;
+        end
       endcase
       seq_item_port.item_done();
     end
   endtask
 
   // setup phase (clock k), access phase (clock k+1), the DUT samples the access at clock k+2
-  task apb(bit w, bit [2:0] off, bit [31:0] d);
-    @(posedge vif.clk);
+  task apb(bit w, bit [2:0] off, bit [31:0] d, bit b2b);
+    if (!b2b) @(posedge vif.clk);
     vif.PADDR   <= {off, 2'b00};
     vif.PWRITE  <= w;
     vif.PWDATA  <= d;

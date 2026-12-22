@@ -30,6 +30,11 @@ class uart_driver extends uvm_driver #(uart_item);
     uart_item s;
     cfg.check();
     @(posedge vif.clk);
+    if (t.glitch_clks > 0) begin
+      vif.line <= 1'b0;
+      repeat (t.glitch_clks) @(posedge vif.clk);
+      bit_out(1);
+    end
     bit_out(0);
     for (int i = 0; i < cfg.data_bits; i++) bit_out(t.data[i]);
     if (cfg.parity != PAR_NONE) bit_out(uart_parity_bit(t.data, cfg.data_bits, cfg.parity) ^ t.bad_parity);

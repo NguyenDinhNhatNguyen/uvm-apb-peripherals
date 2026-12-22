@@ -7,6 +7,13 @@ interface ua_if (input logic clk, input logic rst_n);
 
   logic irq;
   logic tx;
+  logic rst_req = 0;   // the test asks for a reset, top combines it with the power-on reset
+
+  task do_reset(int unsigned n);
+    @(negedge clk) rst_req = 1;
+    repeat (n) @(negedge clk);
+    rst_req = 0;
+  endtask
 
   A_NO_X: assert property (@(posedge clk) disable iff (!rst_n) !$isunknown({irq, tx}))
     else $error("A_NO_X: X on irq or tx");

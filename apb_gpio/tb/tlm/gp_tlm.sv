@@ -1,4 +1,4 @@
-typedef enum {OP_WR, OP_RD, OP_PIN, OP_PINWR, OP_PINRD, OP_WAIT} gp_op_e;
+typedef enum {OP_WR, OP_RD, OP_PIN, OP_PINWR, OP_PINRD, OP_WAIT, OP_RESET} gp_op_e;
 
 // One operation of the driver
 //   OP_WR / OP_RD : APB write or read of register offset `off` (0..7, byte address = off * 4)
@@ -16,6 +16,7 @@ class gp_tlm extends uvm_sequence_item;
   bit [31:0]   data;
   bit [7:0]    pins;
   int unsigned wait_n;
+  bit          b2b;         // OP_WR and OP_RD: the setup phase follows the last access phase with no idle clock
 
   function new(string name = "gp_tlm");
     super.new(name);

@@ -6,12 +6,13 @@ class uart_item extends uvm_sequence_item;
   rand bit          bad_parity;   // driver: invert the parity bit (no effect when parity is PAR_NONE)
   rand bit          bad_stop;     // driver: send 0 in the first stop bit
   rand int unsigned idle_bits;    // driver: idle bit times after the frame
+  rand int unsigned glitch_clks;  // driver: clocks the line is 0 before the frame, then 1 for one bit time. 0: no glitch
   bit               parity_err;   // monitor
   bit               frame_err;    // monitor
   int unsigned      data_bits;
   uart_parity_e     parity;
   int unsigned      stop_bits;
-  constraint c_err  { soft bad_parity == 0; soft bad_stop == 0; }
+  constraint c_err  { soft bad_parity == 0; soft bad_stop == 0; soft glitch_clks == 0; }
   constraint c_idle { soft idle_bits inside {[0:2]}; }
   function new(string name = "uart_item");
     super.new(name);

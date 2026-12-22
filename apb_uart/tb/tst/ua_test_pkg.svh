@@ -14,6 +14,7 @@ package ua_test_pkg;
    `include "ua_tx_test.sv"
    `include "ua_rx_test.sv"
    `include "ua_err_test.sv"
+  `include "ua_edge_test.sv"
    `include "ua_rand_test.sv"
    `include "ua_demo_test.sv"
 

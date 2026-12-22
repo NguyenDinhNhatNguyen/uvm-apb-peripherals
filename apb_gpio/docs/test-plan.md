@@ -15,6 +15,8 @@ Rule IDs refer to [spec.md](spec.md).
 | G9 | R8 | Unmapped offsets give `PSLVERR`, no write effect, read 0 | offsets 0x14, 0x18, 0x1C | `gp_sb`, SVA `A_SLVERR_UNMAPPED`, `A_NO_SLVERR_MAPPED` | `cp_reg` unmapped | P0 | Done | PASS in regression 2026-12-16 |
 | G10 | R9 | `PREADY` timing | all accesses | `gp_sb`, SVA `A_PREADY_ACCESS` | none | P0 | Done | PASS in regression 2026-12-16 |
 | G11 | all | Random mix of reads, writes, pin toggles, waits | random ops | `gp_sb` | all | P1 | Done | PASS in regression 2026-12-16 |
+| G12 | R9 | Back-to-back APB transfers, no idle clock between them | writes and reads with `idle = 0` | `gp_sb`, SVA `A_PREADY_ACCESS` | none | P1 | Done | PASS in regression 2026-12-22 |
+| O1 | R1 | Reset in the middle of an operation, then normal operation again | O1: reset with registers set and an interrupt pending, then normal operation | `gp_sb` | none | P1 | Done | PASS in regression 2026-12-22. Mutant check: `status` without reset is caught in this step. |
 
 Bug injection:
 
@@ -25,4 +27,4 @@ Bug injection:
 
 Priority: P0 must, P1 should, P2 could (reset, data path and protocol rules P0, random mix P1, extra measurements P2).
 
-Totals: 11 Done, 0 In progress, 0 Not started.
+Totals: 13 Done, 0 In progress, 0 Not started.

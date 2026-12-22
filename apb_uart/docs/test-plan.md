@@ -18,9 +18,9 @@ Rule IDs refer to [spec.md](spec.md). Tests are in `tb/tst`, the steps are tasks
 | U12 | R9 | RX overrun | 9 frames, no read | `ua_sb` | `cp_ovr` | P0 | Done | PASS in regression 2026-12-17 |
 | U13 | R6 | TX overflow | 9 writes with `tx_en` 0, then 8 frames out | `ua_sb` | `cp_tovf`, `cp_tx_full` | P0 | Done | PASS in regression 2026-12-17 |
 | U14 | all | Random mix | random formats and `BAUD` 4 to 40, writes, frames with 10 percent errors, reads, `IER` and `ISR` writes (`ua_rand_test`) | `ua_sb` | all | P1 | Done | PASS in regression 2026-12-17 |
-| U15 | R7 | Start-bit glitch shorter than half a bit | none, the VIP UART driver cannot send a glitch | none | none | P2 | Not started | |
-| U16 | R11 | Clear and new event in the same clock | none | none | none | P2 | Not started | |
-| U17 | R2 | Reset in the middle of a frame | none | none | none | P2 | Not started | |
+| U15 | R7 | Start-bit glitch shorter than half a bit | low pulses of 1 to 7 clocks at 16 clocks per bit, each before a frame (`ua_edge_test`) | `ua_sb` | none | P2 | Done | PASS in regression 2026-12-22. Mutant check: the start-bit check of the receiver removed is caught |
+| U16 | R11 | Clear and new event in the same clock | `ISR` clear from 8 clocks before to 2 clocks after a parity and frame error, one clear in the clock of the error (`ua_edge_test`) | `ua_sb`, `irq` level after each clear | none | P2 | Done | PASS in regression 2026-12-22. Mutant check: clear wins over a new event is caught |
+| U17 | R2 | Reset in the middle of a frame | reset at 5 points of a TX and an RX frame, bytes in both FIFOs, then reset values and normal frames (`ua_edge_test`) | `ua_sb` reset of its model, `reset()` of the register model, `STATUS` read | none | P2 | Done | PASS in regression 2026-12-22. Mutant checks: `tx_busy` and the FIFO write pointer without reset are caught |
 
 Bug injection:
 
@@ -31,4 +31,4 @@ Bug injection:
 
 Priority: P0 must, P1 should, P2 could.
 
-Totals: 14 Done, 0 In progress, 3 Not started.
+Totals: 17 Done, 0 In progress, 0 Not started.

@@ -32,6 +32,12 @@ class pw_driver extends uvm_driver #(pw_tlm);
         OP_WR:   apb(1, req.off, req.data);
         OP_RD:   apb(0, req.off, 0);
         OP_WAIT: repeat (req.wait_n) @(posedge vif.clk);
+        OP_RESET: begin   // the pins keep their values during the reset
+          @(negedge vif.clk);
+          clk_rst_vif.rst = 1;
+          repeat (2) @(negedge vif.clk);
+          clk_rst_vif.rst = 0;
+        end
       endcase
       seq_item_port.item_done();
     end

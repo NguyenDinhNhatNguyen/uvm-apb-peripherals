@@ -14,6 +14,7 @@ Rule IDs refer to [spec.md](spec.md).
 | D-8 | D7 | Write 1 clears, write 0 does nothing | clears of `FIRED` and `BAD_KEY` | `wd_sb` | `cx_reg_op` | P0 | Done | PASS in regression 2026-12-16 |
 | D-9 | D8 | Unmapped offsets, `PREADY` | offsets 0x14, 0x18, 0x1C | `wd_sb`, SVA `A_SLVERR_UNMAPPED`, `A_NO_SLVERR_MAPPED`, `A_PREADY_ACCESS` | `cx_reg_op` unmapped | P0 | Done | PASS in regression 2026-12-16 |
 | D-10 | all | Random mix with small values | random | all | all | P1 | Done | PASS in regression 2026-12-16 |
+| D-11 | D8 | Back-to-back APB transfers, no idle clock between them | writes and reads with `idle = 0` | `wd_sb`, SVA `A_PREADY_ACCESS` | none | P1 | Done | PASS in regression 2026-12-22 |
 
 Bug injection:
 
@@ -26,8 +27,8 @@ Bug injection:
 
 | ID | Item | Note | Priority | Status | Remark |
 |---|---|---|---|---|---|
-| O1 | Reset in the middle of an operation, then normal operation again | not covered by `watchdog` tests yet | P1 | Not started | |
+| O1 | Reset in the middle of an operation, then normal operation again | step "O1: reset while the watchdog runs with both flags set, then the same configuration again" of `wd_demo_test` | P1 | Done | PASS in regression 2026-12-22. Mutant check: `bad_key` without reset is caught in this step. |
 
 Priority: P0 must, P1 should, P2 could (reset, data path and protocol rules P0, random mix P1, extra measurements P2).
 
-Totals: 10 Done, 0 In progress, 1 Not started.
+Totals: 12 Done, 0 In progress, 0 Not started.

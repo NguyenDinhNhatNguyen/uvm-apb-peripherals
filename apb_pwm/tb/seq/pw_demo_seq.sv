@@ -96,6 +96,13 @@ class pw_demo_seq extends uvm_sequence #(pw_tlm);
     end
     idle(15);
     cp_log("P9: random operations");
+    // O1: reset in the middle of a PWM cycle, then the same configuration again
+    for (int k = 0; k < 2; k++) begin
+      wr(PER, 7); wr(D0, 1); wr(D1, 4); wr(D2, 7); wr(D3, 8); wr(CTRL, k ? 5'h01 : 5'h1F); idle(13);
+      if (k == 0) begin op(OP_RESET); for (int r = 0; r < 6; r++) rd(r); idle(10); end
+    end
+    idle(10);
+    cp_log("O1: reset in the middle of a PWM cycle, then the same configuration again");
   endtask
 
 endclass

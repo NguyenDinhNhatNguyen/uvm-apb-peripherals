@@ -1,4 +1,4 @@
-typedef enum {OP_WR, OP_RD, OP_WAIT} pw_op_e;
+typedef enum {OP_WR, OP_RD, OP_WAIT, OP_RESET} pw_op_e;
 
 // One operation of the driver: APB write or read of register offset `off` (0..7, byte address = off * 4), or a wait
 class pw_tlm extends uvm_sequence_item;

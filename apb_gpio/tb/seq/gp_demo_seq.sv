@@ -23,6 +23,14 @@ class gp_demo_seq extends uvm_sequence #(gp_tlm);
   task pin(bit [7:0] p);                                op(OP_PIN, 0, 0, p);      endtask
   task idle(int unsigned n);                            op(OP_WAIT, 0, 0, 0, n);  endtask
 
+  // APB transfers with no idle clock in between, the first one follows the last access
+  task b2b(gp_op_e o, bit [2:0] off, bit [31:0] d = 0);
+    gp_tlm req = gp_tlm::type_id::create("req");
+    start_item(req);
+    req.op = o; req.off = off; req.data = d; req.b2b = 1;
+    finish_item(req);
+  endtask
+
   int unsigned cp_n, cp_err;
 
   // [CHECKPOINT] line for the phase that just ended: PASS when no UVM_ERROR was reported during it.
@@ -105,6 +113,23 @@ class gp_demo_seq extends uvm_sequence #(gp_tlm);
     end
     idle(4);
     cp_log("G11: random operations");
+    // G12: back-to-back APB transfers, write after write, read after write and write after read
+    wr(DATA_OUT, 32'h11);
+    b2b(OP_WR, DIR, 32'h22); b2b(OP_WR, INT_EN, 32'h33);
+    b2b(OP_RD, DATA_OUT); b2b(OP_RD, DIR); b2b(OP_RD, INT_EN);
+    for (int i = 0; i < 8; i++) begin b2b(OP_WR, DATA_OUT, 32'h1 << i); b2b(OP_RD, DATA_OUT); end
+    idle(2);
+    cp_log("G12: back-to-back APB transfers");
+    // O1: reset with every register set, pins high and an interrupt pending
+    pin(8'h00); idle(4);
+    wr(INT_EN, 32'hFF); wr(DATA_OUT, 32'hA5); wr(DIR, 32'hFF);
+    pin(8'hFF); idle(4); rd(INT_STATUS);
+    op(OP_RESET);
+    for (int r = 0; r < 5; r++) rd(r);
+    wr(INT_STATUS, 32'hFF); wr(INT_EN, 32'h0F); pin(8'h00); idle(4); pin(8'h3C); idle(4); rd(INT_STATUS);
+    wr(DATA_OUT, 32'h5A); rd(DATA_OUT);
+    idle(4);
+    cp_log("O1: reset with registers set and an interrupt pending, then normal operation");
   endtask
 
 endclass

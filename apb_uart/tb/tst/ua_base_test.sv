@@ -7,6 +7,7 @@ class ua_base_test extends uvm_test;
   ua_cfg   tb_cfg;
   apb_cfg  apb_c;
   uart_cfg tx_c, rx_c;
+  virtual ua_if ua_vif;
   int      n_cp;
 
   function new(string name, uvm_component parent);
@@ -22,6 +23,7 @@ class ua_base_test extends uvm_test;
     if (!uvm_config_db #(virtual apb_if)::get(this, "", "APB_VIF", apb_c.vif)) `uvm_fatal(get_name(), "no APB_VIF")
     if (!uvm_config_db #(virtual uart_if)::get(this, "", "TX_VIF", tx_c.vif))  `uvm_fatal(get_name(), "no TX_VIF")
     if (!uvm_config_db #(virtual uart_if)::get(this, "", "RX_VIF", rx_c.vif))  `uvm_fatal(get_name(), "no RX_VIF")
+    if (!uvm_config_db #(virtual ua_if)::get(this, "", "UA_VIF", ua_vif))      `uvm_fatal(get_name(), "no UA_VIF")
     apb_c.apb4      = 0;
     tx_c.is_active  = UVM_PASSIVE;
     tx_c.data_bits  = 8;            // reset value of CTRL
@@ -29,7 +31,6 @@ class ua_base_test extends uvm_test;
     uvm_config_db #(apb_cfg)::set(this, "env.apb", "cfg", apb_c);
     uvm_config_db #(uart_cfg)::set(this, "env.tx_agt", "cfg", tx_c);
     uvm_config_db #(uart_cfg)::set(this, "env.rx_agt", "cfg", rx_c);
-    uvm_config_db #(ua_cfg)::set(this, "*", "TB_CONFIG", tb_cfg);
     env_h = ua_env::type_id::create("env", this);
   endfunction
 
@@ -101,9 +102,9 @@ class ua_base_test extends uvm_test;
     uw(env_h.regs.DATA, b);
   endtask
 
-  task rx_frame(bit [7:0] d, bit bad_par = 0, bit bad_stop = 0, int unsigned idle = 1);
+  task rx_frame(bit [7:0] d, bit bad_par = 0, bit bad_stop = 0, int unsigned idle = 1, int unsigned glitch = 0);
     ua_frame_seq f = ua_frame_seq::type_id::create("f");
-    f.d = d; f.bad_par = bad_par; f.bad_stop = bad_stop; f.idle = idle;
+    f.d = d; f.bad_par = bad_par; f.bad_stop = bad_stop; f.idle = idle; f.glitch = glitch;
     f.start(env_h.rx_agt.sequencer);
   endtask
 
@@ -284,6 +285,104 @@ class ua_base_test extends uvm_test;
     ur(env_h.regs.ISR, s);
     uw(env_h.regs.IER, 0);
     checkpoint("R6, R12: ninth DATA write with the TX FIFO full sets tx_ovf and is dropped, 8 frames sent", b);
+  endtask
+
+  // R7: a low pulse shorter than half a bit is not a start bit
+  task do_glitch();
+    bit [31:0]   s;
+    int unsigned b;
+
+    b = errs_all();
+    set_format(8, 1, 0, 16, 0, 1);
+    for (int g = 1; g <= 7; g++) rx_frame($urandom, 0, 0, 1, g);
+    ur(env_h.regs.ISR, s);
+    read_all_rx();
+    ur(env_h.regs.ISR, s);
+    checkpoint("R7: low pulses of 1 to 7 clocks (16 clocks per bit) before a frame are ignored", b);
+  endtask
+
+  // One frame with a parity and a stop bit error, ISR cleared wr_n clocks after its start bit (0: not cleared).
+  // set_at is the clock edge where the flags are set, clr_at the edge of the ISR write, both counted from the start bit.
+  task race(int wr_n, output int set_at, output int clr_at);
+    virtual apb_if v = apb_c.vif;
+    set_at = 0; clr_at = 0;
+    fork
+      rx_frame(8'h5A, 1, 1, 3);
+      begin
+        @(negedge rx_c.vif.line);
+        fork
+          for (int n = 1; n <= 190; n++) begin
+            @(posedge v.PCLK);
+            if (ua_vif.irq && set_at == 0)               set_at = n - 1;
+            if (v.PSEL && v.PENABLE && clr_at == 0)      clr_at = n;
+          end
+          if (wr_n > 0) begin
+            repeat (wr_n) @(posedge v.PCLK);
+            uw(env_h.regs.ISR, 6'b00_1100);
+          end
+        join
+      end
+    join
+  endtask
+
+  // R11: an event in the same clock as the clear wins
+  task do_race();
+    bit [31:0]   s;
+    int unsigned b;
+    int          ev, set_at, clr_at, n_same;
+
+    b = errs_all();
+    set_format(8, 1, 0, 16, 0, 1);
+    uw(env_h.regs.IER, 6'b00_1100);
+    race(0, ev, clr_at);
+    for (int w = ev - 8; w <= ev + 2; w++) begin
+      uw(env_h.regs.ISR, 6'b00_1100);
+      read_all_rx();
+      race(w, set_at, clr_at);
+      if (clr_at == ev) n_same++;
+      if (ua_vif.irq !== (clr_at <= ev))
+        `uvm_error(get_name(), $sformatf("R11: flags set at clock %0d, cleared at clock %0d: irq EXPECTED %0b ACTUAL %0b", ev, clr_at, clr_at <= ev, ua_vif.irq))
+      if (clr_at <= ev) ur(env_h.regs.ISR, s);
+    end
+    if (n_same == 0) `uvm_error(get_name(), "R11: no clear hit the clock of the event")
+    uw(env_h.regs.ISR, 6'b00_1100);
+    uw(env_h.regs.IER, 0);
+    read_all_rx();
+    checkpoint("R11: ISR clear from 8 clocks before to 2 after a new error, the event wins in the same clock", b);
+  endtask
+
+  // R2: reset during a frame on tx and on rx, with bytes in both FIFOs and a flag set
+  task do_rst();
+    bit [31:0]   s;
+    int unsigned b;
+
+    b = errs_all();
+    for (int k = 0; k < 5; k++) begin
+      set_format(8, 1, 0, 16, 1, 1);
+      uw(env_h.regs.IER, 6'b11_1101);
+      rx_frame($urandom, 1);
+      repeat (3) tx_byte($urandom);
+      fork
+        rx_frame($urandom);
+        begin
+          repeat (20 + 35 * k) @(posedge apb_c.vif.PCLK);
+          ua_vif.do_reset(3);
+          env_h.regs.reset();
+        end
+      join
+      repeat (12 * 16) @(posedge apb_c.vif.PCLK);   // the monitors finish the cut frames
+      ur(env_h.regs.STATUS, s);
+      if (s != 32'h05) `uvm_error(get_name(), $sformatf("R2: STATUS after the reset EXPECTED 0x05 ACTUAL 0x%0h", s))
+      ur(env_h.regs.CTRL, s);   ur(env_h.regs.BAUD, s);
+      ur(env_h.regs.IER, s);    ur(env_h.regs.ISR, s);  ur(env_h.regs.DATA, s);
+      set_format(8, 2, 0, 16, 1, 1);
+      tx_byte($urandom);
+      rx_frame($urandom);
+      read_all_rx();
+      ur(env_h.regs.ISR, s);
+      wait_tx_idle();
+    end
+    checkpoint("R2: reset during a tx and an rx frame, reset values, then normal frames", b);
   endtask
 
   // random formats and a random mix of operations on both directions

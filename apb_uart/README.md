@@ -27,6 +27,7 @@ ua_if: SVA A_NO_X (irq, tx), A_TX_RESET; apb_if: APB protocol SVA of the VIP
 | `ua_tx_test` | 24 frame formats, `BAUD` 4, 37 and 300, `tx_en` gating |
 | `ua_rx_test` | 24 frame formats, `BAUD` 4, 37 and 300 with back-to-back frames, RX FIFO full, read when empty, `rx_en` 0 |
 | `ua_err_test` | parity and frame errors, write 1 to clear one bit, RX overrun, TX overflow, `irq` with several `IER` values |
+| `ua_edge_test` | start-bit glitches of 1 to 7 clocks, `ISR` clear in the clocks around a new error, reset during a TX and an RX frame |
 | `ua_rand_test` | random format and `BAUD` (4 to 40) every 25 operations, random writes, frames (10 percent with errors), reads, `IER` and `ISR` writes. `+NUM_RAND=<n>` (default 200) |
 | `ua_demo_test` | the steps of the first four tests in order, used by `run_all.sh` |
 
@@ -59,6 +60,8 @@ A run passes when `UVM_ERROR` is 0 and the line `simulator errors (assertion fai
 | `BUG=2` | caught, first FAIL checkpoint 11 (write 1 to clear): `ISR sticky bits: EXPECTED 0x2 ACTUAL 0x0` |
 
 Coverage, `ua_demo_test` seed 1 merged with `ua_rand_test` seed 4: `ua_cov` 100 percent (all 4 covergroups), `uart_cov` of the VIP 100 percent (format cross on tx and rx). `apb_cov` of the VIP is 69 percent: the wait-state bins and the PSTRB bins can never be hit, because the DUT has no wait state and is an APB3 slave. These bins are left in the report on purpose, they are not excluded.
+
+Assertion pass counts from the regression of 2026-12-22: 10 assertions, 2 never passed in any run: `A_STABLE_WAIT`, `A_STRB_READ`. Both are VIP assertions on wait states and PSTRB, which this DUT does not have.
 
 ## Explain it
 
